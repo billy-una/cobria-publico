@@ -1,0 +1,154 @@
+\documentclass[12pt,oneside]{book}
+\providecommand{\blindreview}{0}
+
+\usepackage[spanish,es-nodecimaldot,es-noquoting]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\setlength{\emergencystretch}{2em}
+\usepackage{geometry}
+\geometry{letterpaper,top=2.7cm,bottom=2.7cm,left=3.2cm,right=2.7cm}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{csquotes}
+\usepackage{amsmath,mathtools}
+\usepackage{booktabs,tabularx,longtable,array,multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\setlength{\cftsecnumwidth}{3.2em}
+\usepackage{hyperref}
+\usepackage[nameinlink,noabbrev,spanish]{cleveref}
+\usepackage[backend=biber,style=apa,sorting=nyt,maxcitenames=2]{biblatex}
+\addbibresource{referencias.bib}
+\input{editorial/generated/identity.tex}
+\input{editorial/generated/evidence-r7.tex}
+\input{editorial/ep6/synthesis.tex}
+\input{editorial/ep7/method.tex}
+\input{editorial/ep8/scope.tex}
+
+\definecolor{cobriaBlue}{gray}{0}
+\definecolor{cobriaGreen}{gray}{0}
+\definecolor{cobriaGold}{gray}{0}
+\definecolor{cobriaLight}{gray}{0.96}
+
+\hypersetup{
+  hidelinks,
+  pdftitle={COBRIA: diseño y evaluación de contratos reconstruibles para sistemas NoSQL documentales},
+  pdfauthor={\ifnum\blindreview=1 Autor anonimizado\else \COBRIAAutor\fi},
+  pdfsubject={Documento maestro de investigación de la propuesta independiente COBRIA},
+  pdfkeywords={COBRIA, NoSQL documental, proyecciones reconstruibles, arquitectura de software, procedencia}
+}
+
+\pagestyle{fancy}
+\setlength{\headheight}{14.5pt}
+\fancyhf{}
+\fancyhead[L]{\small COBRIA}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries}
+  {\filleft\Large\chaptername\ \thechapter}
+  {1ex}
+  {\titlerule[0.6pt]\vspace{1.5ex}\huge}
+
+\newcommand{\COBRIA}{\textsf{COBRIA}}
+\newcommand{\pendiente}[1]{\textit{[Pendiente: #1]}}
+
+\begin{document}
+\frontmatter
+\hypersetup{pageanchor=false}
+\input{portada}
+\hypersetup{pageanchor=true}
+\setcounter{page}{1}
+
+\chapter*{Declaración de alcance y originalidad}
+\addcontentsline{toc}{chapter}{Declaración de alcance y originalidad}
+Este manuscrito propone, formaliza y evalúa una integración arquitectónica denominada
+\COBRIA. No se atribuye como invención propia ninguno de los patrones consolidados que
+la componen, entre ellos Repositorio, Mapeador de datos, Capa de servicios, casos de uso, vistas
+materializadas, separación de modelos de lectura y escritura o generación dirigida por
+metadatos. La contribución buscada reside en su articulación explícita alrededor de
+entidades canónicas, proyecciones reconstruibles, aislamiento multiinquilino y preparación
+trazable para minería de datos e inteligencia artificial, así como en su evaluación
+mediante una implementación neutral y perfiles anonimizados con profundidad de
+observación declarada. \COBRIAPerfilesCientificos
+
+Los inventarios originales se describen como \emph{Sistema A} y \emph{Sistema B};
+una observación complementaria de un tercer sistema se retiró del estudio. Los
+experimentos emplearon datos sintéticos o semirrealistas y configuraciones reproducibles.
+Los seudónimos son una convención editorial, no anonimato efectivo: los dos repositorios
+son proyectos propios del autor. La procedencia del repositorio de COBRIA y su anexo
+técnico registran sus nombres y enlaces. No se publican su código, credenciales ni datos personales.
+
+\chapter*{Resumen}
+\addcontentsline{toc}{chapter}{Resumen}
+\COBRIAResumenCientifico
+
+\noindent\textbf{Palabras clave:} NoSQL; datos canónicos; proyecciones reconstruibles;
+multiinquilinato; vistas materializadas; minería de datos; inteligencia artificial;
+arquitectura dirigida por metadatos.
+
+\clearpage
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+
+\mainmatter
+\part{Fundamentos de la investigación}
+\input{partes/parte-i-fundamentos}
+
+\part{Diseño y formalización de COBRIA}
+\input{partes/parte-ii-diseno-formalizacion}
+
+\part{Rendimiento, complejidad y optimización}
+\input{partes/parte-iii-rendimiento-optimizacion}
+
+\part{Analítica, minería de datos e inteligencia artificial}
+\input{partes/parte-iv-analitica-ia}
+
+\part{Implementación de referencia y casos de estudio}
+\input{partes/parte-v-implementacion-casos}
+
+\part{Evaluación experimental, análisis y validez}
+\input{partes/parte-vi-evaluacion-nosql}
+\input{partes/parte-r8-evidencia-confirmatoria}
+
+\part{Síntesis, adopción y conclusiones}
+\input{partes/parte-vii-sintesis-nosql}
+
+\part{Manual de réplica y operación NoSQL}
+\input{partes/parte-viii-manual-replica-nosql}
+
+\part{Antecedentes experimentales segregados}
+\input{partes/antecedente-evaluacion-embebida}
+
+\IfFileExists{partes/parte-viii-anexos-reproducibilidad.tex}{%
+  \part{Archivo metodológico inicial}
+  \input{partes/parte-viii-anexos-reproducibilidad}%
+}{%
+  \part{Nota sobre anexos históricos}
+  \chapter{Material no incluido en esta edición}
+  El anexo histórico independiente no forma parte del paquete actual. Los procedimientos
+  vigentes de réplica y operación se conservan en la parte anterior; no se reconstruyen
+  anexos eliminados ni resultados ausentes mediante inferencias editoriales.
+}
+
+\backmatter
+\printbibliography[heading=bibintoc,title={Referencias}]
+\end{document}

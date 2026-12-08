@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "1.0.0",
+  "method": "cobria-engineering-manifest-v1",
+  "project": {
+    "remote": "https://github.com/billy-una/BSHandball.git",
+    "ref": "10f497384f5a7ea2456aee32623194ea02924186",
+    "commit": "10f497384f5a7ea2456aee32623194ea02924186",
+    "sourceMode": "git-ref"
+  },
+  "scope": "comparación de transferencia Engineering desde objetos Git",
+  "summary": {
+    "contracts": 8,
+    "implementedLocal": 4,
+    "operationallyValidated": 0
+  },
+  "checks": [
+    {
+      "id": "ENG-001",
+      "name": "Estado operativo explícito",
+      "owner": "producto",
+      "structuralStatus": "implemented-local",
+      "operationalStatus": "not-assessed",
+      "evidence": [
+        {
+          "path": "src/public/logicLayer/services/servicesThing/general/UIStateManager.js",
+          "exists": true,
+          "sha256": "7352ec615c3e247cc45af9d2ccd3edd221461b929c5acd499d9c169796530fdd",
+          "tokens": [
+            {
+              "token": "loading",
+              "found": true
+            },
+            {
+              "token": "empty",
+              "found": true
+            },
+            {
+              "token": "error",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ENG-002",
+      "name": "Autoridad transaccional",
+      "owner": "aplicación",
+      "structuralStatus": "implemented-local",
+      "operationalStatus": "not-assessed",
+      "evidence": [
+        {
+          "path": "src/server/lib/trusted-team-context.js",
+          "exists": true,
+          "sha256": "8d01b6fe9df959d6beceb34416483db84e13a344d69e7f7bd76df3bb425199ba",
+          "tokens": [
+            {
+              "token": "teamId",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ENG-003",
+      "name": "Cola fuera de línea gobernada",
+      "owner": "plataforma",
+      "structuralStatus": "gap",
+      "operationalStatus": "not-assessed",
+      "evidence": [
+        {
+          "path": "src/public/logicLayer/services/servicesOffline/OfflineSyncQueue.js",
+          "exists": true,
+          "sha256": "f560792c5e24a97d8a3dd619b046c735d1f291c2c2821931f13b9c83c733e9bc",
+          "tokens": [
+            {
+              "token": "retry",
+              "found": false
+            },
+            {
+              "token": "queue",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ENG-004",
+      "name": "Promoción ligada al artefacto",
+      "owner": "release",
+      "structuralStatus": "gap",
+      "operationalStatus": "not-assessed",
+      "evidence": [
+        {
+          "path": "documentacion/INFRASTRUCTURE/deployment-devops.md",
+          "exists": true,
+          "sha256": "f797a9b38591f07698d2ff031f47c477cb39aa2e93c73f1307a5af2ad101935d",
+          "tokens": [
+            {
+              "token": "rollback",
+              "found": true
+            },
+            {
+              "token": "artifact",
+              "found": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ENG-005",
+      "name": "Telemetría privada y no bloqueante",
+      "owner": "operación",
+      "structuralStatus": "gap",
+      "operationalStatus": "not-assessed",
+      "evidence": [
+        {
+          "path": "src/server/analytics/ErrorTelemetryService.js",
+          "exists": true,
+          "sha256": "619ad8a8db29aea202ecdc019d4680c29b4a3b62bc190e5fd25d45db42283afe",
+          "tokens": [
+            {
+              "token": "sanit",
+              "found": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ENG-006",
+      "name": "Optimización con presupuesto",
+      "owner": "módulo",
+      "structuralStatus": "implemented-local",
+      "operationalStatus": "not-assessed",
+      "evidence": [
+        {
+          "path": "src/public/tools/frontend/check-bundle-budgets.mjs",
+          "exists": true,
+          "sha256": "4102ef4d49709e15018f96ddb7c601143cfbc6723f83476dce685d72ac57a6ca",
+          "tokens": [
+            {
+              "token": "budget",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ENG-007",
+      "name": "Estrangulamiento verificable de legado",
+      "owner": "mantenimiento",
+      "structuralStatus": "implemented-local",
+      "operationalStatus": "not-assessed",
+      "evidence": [
+        {
+          "path": "documentacion/DEVELOPMENT/MODULES/CLIPS_LEGACY_BOUNDARY.md",
+          "exists": true,
+          "sha256": "7d34ceeebce625ec0149f58a68ce603df24ac2e9a4327a662cd240005617da85",
+          "tokens": [
+            {
+              "token": "no puede crecer",
+              "found": true
+            },
+            {
+              "token": "funcionalidad nueva",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ENG-008",
+      "name": "Incidente como conocimiento",
+      "owner": "incidente",
+      "structuralStatus": "gap",
+      "operationalStatus": "not-assessed",
+      "evidence": [
+        {
+          "path": "documentacion/INFRASTRUCTURE/production-runbook.md",
+          "exists": true,
+          "sha256": "126f06b2b7886ef8ec743f6e272b03aac0537d0d687b92b589201e437c04bbd1",
+          "tokens": [
+            {
+              "token": "causa raíz",
+              "found": false
+            },
+            {
+              "token": "riesgo residual",
+              "found": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "no ejecuta el código del proyecto",
+    "no evalúa producción ni seguridad integral",
+    "la presencia textual requiere revisión humana",
+    "gap no significa incumplimiento"
+  ]
+}

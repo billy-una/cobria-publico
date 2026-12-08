@@ -1,0 +1,518 @@
+\documentclass[12pt]{article}
+\providecommand{\blindreview}{0}
+\usepackage[spanish,es-nodecimaldot,es-noquoting]{babel}
+\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath,microtype}
+\setlength{\emergencystretch}{2em}
+\usepackage[letterpaper,margin=2.55cm]{geometry}
+\usepackage{setspace,csquotes}\onehalfspacing
+\usepackage{amsmath,booktabs,tabularx,array,float,enumitem}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\input{editorial/generated/identity.tex}
+\input{editorial/generated/evidence-r7.tex}
+\input{editorial/ep6/synthesis.tex}
+\input{editorial/ep7/method.tex}
+\input{editorial/ep8/scope.tex}
+\usepackage{hyperref}\hypersetup{hidelinks,pdftitle={Contratos reconstruibles con ámbito explícito para sistemas NoSQL documentales},pdfauthor={\ifnum\blindreview=1 Autor anonimizado\else\COBRIAAutor\fi},pdfsubject={Artículo científico de la propuesta independiente COBRIA},pdfkeywords={COBRIA, NoSQL documental, ámbito, reconstrucción, procedencia}}
+\usepackage[backend=biber,style=apa,sorting=nyt,maxcitenames=2]{biblatex}
+\addbibresource{referencias.bib}
+\newcommand{\COBRIA}{\textsf{COBRIA}}
+\title{\textbf{Contratos reconstruibles con ámbito explícito para sistemas NoSQL documentales}}
+\author{\ifnum\blindreview=1 Autor anonimizado\else\COBRIAAutor\\Investigador independiente, \COBRIALugar\fi}
+\date{\COBRIAAnio}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\COBRIAResumenCientifico
+\end{abstract}
+
+\noindent\textbf{Palabras clave:} NoSQL documental; datos canónicos; proyecciones
+reconstruibles; multiinquilinato; procedencia; minería de datos; inteligencia artificial.
+
+\section{Introducción}
+
+Una aplicación documental rara vez conserva una sola forma de cada hecho. Las reglas de
+negocio necesitan documentos completos; las interfaces requieren respuestas breves;
+la analítica necesita cortes estables; y la inteligencia artificial necesita fragmentos
+con evidencia y autorización. Duplicar puede ser correcto, pero la copia se vuelve
+peligrosa cuando nadie puede responder de dónde provino, qué versión representa, a qué
+ámbito pertenece o cómo se repara.
+
+La literatura describe separación de lectura y escritura, procesamiento de eventos,
+procedencia, almacenes de características y gobierno de productos de datos
+\parencite{microsoft2025cqrs,fowler2005eventsourcing,buneman2001provenance,
+orr2021featurestores,li2023featurestore}. COBRIA no reclama esos mecanismos como nuevos.
+Su contribución es composicional: convertir reconstrucción, ámbito y equivalencia en un
+contrato verificable que acompaña a cada representación derivada.
+
+La pregunta principal es: \emph{¿qué contrato permite optimizar lecturas documentales
+sin crear una autoridad paralela ni debilitar aislamiento, trazabilidad y capacidad de
+reparación?} Se derivan cuatro preguntas: cómo formalizar la proyección; qué invariantes
+comprobar; cómo extender el contrato hacia analítica e inteligencia artificial; y qué
+evidencia hace falta para justificar su costo.
+
+La contribución principal es el contrato reconstruible con ámbito. Se concreta en:
+\begin{enumerate}[leftmargin=*]
+\item una definición formal que articula mecanismos conocidos y permite formular
+obligaciones refutables;
+\item su operacionalización en contratos y pruebas con alcance declarado;
+\item una evaluación interna acotada, separando mediciones históricas de controles
+posteriores y de resultados todavía pendientes.
+\end{enumerate}
+
+\section{Contexto y vacío de investigación}
+
+Bigtable y Dynamo mostraron que partición, replicación, disponibilidad y patrones de
+acceso deben considerarse desde el diseño \parencite{chang2006bigtable,
+decandia2007dynamo}. La flexibilidad documental no elimina el esquema: lo distribuye
+entre código, índices, reglas de acceso, eventos, cachés y consumidores.
+
+La investigación sobre vistas materializadas estudia mantenimiento incremental,
+selección de vistas y costo de actualización \parencite{gupta1993incremental,
+gupta1995materialized}. En bases con esquemas flexibles se han propuesto técnicas para
+identificar, adaptar y migrar estructuras heterogéneas
+\parencite{aulbach2009flexibleschemas,ni2014adaptiveschema,
+rico2016multitarget,scherzinger2013schema}. Estos trabajos explican cómo conservar o
+transformar representaciones; COBRIA añade a la decisión los límites de autoridad,
+ámbito, equivalencia y reparación.
+
+La separación de modelos ofrece vocabulario para lectura y escritura; los eventos pueden
+rehidratar estado; los almacenes de características preservan definiciones entre
+entrenamiento e inferencia; y la procedencia explica cómo se obtuvo un resultado. Una
+implementación todavía debe decidir quién posee autoridad, qué ámbito restringe la
+copia, qué equivalencia se acepta y qué reparación es ejecutable.
+
+CQRS y las vistas materializadas separan caminos de lectura
+\parencite{microsoft2025cqrs,microsoft2025materialized}; el procesamiento por eventos
+permite reconstruir estado \parencite{fowler2005eventsourcing}; y la procedencia,
+datasheets y model cards hacen explícito el origen y los límites de productos de datos
+\parencite{buneman2001provenance,gebru2021datasheets,mitchell2019modelcards}. Los
+almacenes de características y las arquitecturas lakehouse abordan consistencia y
+reutilización analítica \parencite{orr2021featurestores,li2023featurestore,
+armbrust2021lakehouse}. COBRIA no reemplaza esas familias: ofrece una ficha común para
+decidir cuándo combinarlas en un sistema documental.
+
+Metodológicamente, la propuesta sigue ciencia del diseño
+\parencite{hevner2004designscience,peffers2007dsrm}. La evaluación de rendimiento se
+apoya en cargas repetibles y unidades inferenciales explícitas, coherentes con YCSB y
+con principios clásicos de medición \parencite{cooper2010ycsb,jain1991performance}.
+Para inteligencia artificial, la gestión de riesgos y la deuda técnica exigen distinguir
+artefactos verificables de promesas generales \parencite{sculley2015debt,
+nist2023airmf,nist2024genai}.
+
+El problema abordado es cómo expresar conjuntamente optimización operacional,
+aislamiento, evolución y reparación en una ficha contractual de sistemas documentales.
+La revisión exploratoria motiva esa composición, pero no establece que no exista otra
+equivalente. La aportación propuesta es una integración especificada y refutable;
+la novedad absoluta y la exhaustividad de la búsqueda no se dan por demostradas.
+
+\COBRIAMetodoLiteratura
+
+\COBRIAAlcanceEPocho
+
+PROV-DM ofrece un vocabulario de entidades, actividades, agentes y derivaciones
+\parencite{w3c2013prov}; conservar inmutabilidad también ayuda a razonar sobre
+estado y copias \parencite{helland2015immutability}. Son antecedentes, no mecanismos
+inventados por COBRIA ni una declaración de conformidad con W3C. La fuga de datos
+puede invalidar conclusiones de aprendizaje automático \parencite{kapoor2023leakage};
+por eso registrar origen y corte temporal no equivale a demostrar calidad predictiva.
+
+La documentación de MongoDB, CouchDB y OpenSearch distingue actualización
+condicional, revisión documental y cambio de alias
+\parencite{mongodbAtomicity,apacheCouchDocumentApi,opensearch32Alias}. Un cambio de
+alias atómico no prueba por sí solo equivalencia de la candidata o CAS de revisión.
+Las guías consultadas delimitan capacidades; no sustituyen ensayos de los adaptadores.
+
+\input{editorial/ep7/comparison.tex}
+
+La evaluación de calidad requiere distinguir el atributo del producto, su medida y
+la decisión contextual. SQuaRE ofrece referencias para organizar esa evaluación
+\parencite{iso25010_2023,iso25040_2024}; el artículo introductorio de
+\textcite{roa2015iso25000} se conserva como antecedente, no como edición vigente
+de la norma. La correspondencia temática incorporada al ecosistema no constituye
+evaluación de cláusulas ni certificación ISO, y no modifica los niveles de Core.
+
+\section{Contrato COBRIA}
+
+Sea $C$ una colección de documentos canónicos. Una proyección $P_i$ se describe por:
+\[
+K_i=\langle C,f_i,\theta_i,s,v,\phi_i,e_i,r_i,o_i\rangle,
+\]
+donde $f_i$ es la transformación, $\theta_i$ sus catálogos y políticas, $s$ el ámbito,
+$v$ la versión, $\phi_i$ el límite de frescura, $e_i$ el verificador de equivalencia,
+$r_i$ la reconstrucción y $o_i$ la propiedad operacional del componente.
+
+Core 1.0 declara diez invariantes; el artículo los resume sin sustituir la norma:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{autoridad}: solo $C$ acepta cambios de dominio autoritativos;
+\item \textbf{ámbito}: identidad, consulta, caché, evento y recuperación incluyen $s$;
+\item \textbf{procedencia}: cada elemento derivado enlaza origen y versión;
+\item \textbf{reconstrucción}: $r_i(C,\theta_i,v)$ produce una candidata completa;
+\item \textbf{equivalencia}: $e_i$ compara resultado lógico, no representación física;
+\item \textbf{idempotencia}: repetir una entrega lógica no duplica efectos;
+\item \textbf{monotonicidad}: una revisión obsoleta no reduce la revisión visible;
+\item \textbf{publicación segura}: la candidata se verifica antes de sustituir la activa;
+\item \textbf{operabilidad}: existen responsable, métricas, alerta y criterio de retiro;
+\item \textbf{fallo cerrado}: se rechaza ausencia de ámbito, versión o autorización
+antes del acceso sensible.
+\end{enumerate}
+
+La publicación segura construye $P_i^{v+1}$, verifica equivalencia y cambia un alias de
+forma indivisible. La versión activa no se vacía durante el proceso. La actualización
+incremental es válida si puede repetirse y si una reconstrucción total periódica detecta
+omisiones o deriva.
+
+\section{Arquitectura documental}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[node distance=1.1cm and 1.25cm,b/.style={draw,rounded corners,minimum width=3.1cm,minimum height=.9cm,align=center},a/.style={-{Latex[length=2mm]},thick}]
+\node[b] (u) {Caso de uso};
+\node[b,below left=of u] (c) {Documento canónico};
+\node[b,below=of u] (p) {Proyección reconstruible};
+\node[b,below right=of u] (d) {Producto de datos};
+\node[b,below=of p] (m) {Metadatos, ámbito y versión};
+\draw[a] (u)--(c);\draw[a] (c)--(p);\draw[a] (p)--(u);
+\draw[a] (p)--(d);\draw[a] (m)--(c);\draw[a] (m)--(p);\draw[a] (m)--(d);
+\end{tikzpicture}
+\caption{Relaciones principales del contrato COBRIA en NoSQL documental.}
+\end{figure}
+
+El objeto canónico expresa identidad, revisión, tiempo y ciclo de vida. El Dater traduce
+entre esa semántica y documentos físicos, índices y consultas. El servicio ejecuta
+reglas y autorización. El catálogo conserva vocabulario versionado. Esta separación es
+una guía de responsabilidades; no obliga a multiplicar clases cuando un módulo pequeño
+puede cumplir el mismo contrato.
+
+\section{Minería de datos e inteligencia artificial}
+
+Un conjunto de datos reconstruible es una proyección fechada. Declara población,
+ventana temporal, transformación, versión de catálogos, exclusiones, semilla y política
+de división. Una característica versionada añade definición, tipo, tiempo de evento,
+tiempo de conocimiento y prevención de fuga temporal.
+
+La recuperación aumentada restringe candidatos por ámbito antes de calcular similitud.
+Cada fragmento conserva documento fuente, revisión, versión, autorización y fecha. La
+respuesta enlaza evidencia o se abstiene. Una herramienta de agente añade capacidad
+mínima, validación, idempotencia, confirmación para efectos de alto riesgo y registro.
+
+Estas propiedades no garantizan exactitud de un modelo. Sí hacen reproducible el insumo,
+limitan cruces de ámbito y permiten retirar productos afectados por cambios o borrado.
+
+\section{Método}
+
+La investigación sigue ciencia del diseño: problema, objetivos, construcción,
+demostración, evaluación y comunicación. \COBRIAPerfilesCientificos
+Los dominios son eventos y multimedia y operación hotelera.
+Se inspeccionan canónicos, Daters, servicios, catálogos, reglas, índices, funciones y
+derivados. La recurrencia motiva el problema; no estima su frecuencia poblacional.
+
+La evaluación activa se restringe a NoSQL documental. Se distinguen evidencia
+estructural, ejecutable y empírica. El protocolo registra motor, región, escala, ámbitos,
+forma documental, índices, semillas, calentamiento, orden, versión y descartes. La
+corrida completa es la unidad inferencial.
+
+Las hipótesis son: HN1, reconstrucción equivalente; HN2, cero cruces de ámbito; HN3,
+idempotencia y revisión; HN4, reproducción de productos analíticos; y HN5, beneficio de
+lectura suficiente para pagar mantenimiento. Son objetivos de evaluación, no hipótesis
+íntegramente confirmadas por R7. Ese arnés anterior examina controles más acotados;
+PC2 implementa obligaciones adicionales y PC3 debe aportar las nuevas mediciones.
+La transferencia a otros equipos, topologías y servicios administrados permanece abierta.
+
+\section{Protocolo experimental NoSQL}
+
+\begin{table}[H]\centering
+\caption{Familias de evaluación y criterios de diseño; no cobertura íntegra del arnés R7.}
+\begin{tabularx}{\textwidth}{p{1.4cm}p{3.5cm}X}\toprule
+Código & Experimento & Aceptación\\\midrule
+P1 & consulta canónica frente a proyección & mismo resultado y mejora del objetivo declarado\\
+P2 & amplificación de escritura & operaciones, bytes, eventos y convergencia dentro de presupuesto\\
+R1 & reconstrucción total e incremental & equivalencia, idempotencia y publicación segura\\
+S1 & aislamiento adversarial & cero documentos cruzados y rechazo sin ámbito\\
+A1 & conjunto, recuperación y herramientas & procedencia completa, abstención y cero fugas\\
+\bottomrule\end{tabularx}\end{table}
+
+P1 y P2 deben ejecutarse en al menos dos motores NoSQL, con treinta corridas válidas por
+celda, orden rotado, escalas múltiples y resultados negativos publicados. R1 interrumpe
+la construcción antes de publicar; S1 manipula identidad, caché y búsqueda; A1 introduce
+eventos tardíos, duplicados, catálogos desconocidos y documentos incompletos.
+
+\section{Resultados disponibles y estado de la evidencia}
+
+\input{editorial/ep6/evidence-table.tex}
+
+Los dos perfiles contienen fuentes documentales, capas de acceso, servicios, catálogos
+y derivados. La recurrencia documenta el problema en los perfiles observados, sin
+estimar su prevalencia ni el beneficio de adoptar la propuesta en otros equipos.
+Las pruebas disponibles verifican reglas de acceso, roles, aislamiento, ciclos de vida,
+idempotencia y reconstrucción en rutas concretas. Una observación longitudinal también
+muestra reducción de accesos directos desde presentación hacia la capa documental.
+
+El conjunto histórico R7 contiene \COBRIARSevenObservations{} corridas internas: tres
+motores, tres escalas y \COBRIARSevenRunsPerCell{} repeticiones por celda. MongoDB
+\COBRIARSevenMongoVersion{} y CouchDB \COBRIARSevenCouchVersion{} se ejecutaron en
+contenedores amd64 dentro de una máquina virtual x86\_64 emulada sobre un equipo Apple
+silicon; OpenSearch \COBRIARSevenOpenSearchVersion{} se ejecutó en un contenedor arm64
+dentro de una máquina virtual arm64 del mismo equipo. La prueba distribuida preliminar
+había registrado un fallo de OpenSearch bajo la emulación x86\_64 (\texttt{SIGILL} durante
+la carga), sin corrida válida. Esta diferencia de plataforma impide comparar tiempos entre
+motores: las comparaciones de R7 se hacen dentro de cada motor. Las 90 corridas de cada motor aprobaron los indicadores denominados
+P1, P2, R1, S1 y A1 por el arnés de esa versión, no todos los controles posteriores.
+Las huellas SHA-256 de los eventos crudos y los manifiestos de entorno acompañan al
+análisis. Los antecedentes embebidos y el conjunto distribuido preliminar permanecen
+segregados; no se suman a R7 ni completan el conjunto PC3.
+
+\COBRIALimiteHistoricoRSeven
+
+\begin{table}[H]\centering\small
+\caption{Comparación pareada de lectura en R7. Una razón menor que uno favorece la
+proyección; la diferencia es proyección menos lectura canónica.}
+\begin{tabular}{lrrrrr}\toprule
+Motor & $n$ & razón mediana & diferencia media (ms) & $d_z$ & $p$ de Holm\\\midrule
+\COBRIARSevenTableRows
+\bottomrule\end{tabular}
+\end{table}
+
+En ocho celdas la lectura proyectada favoreció la comparación pareada con ajuste de
+Holm. Cada par pertenece a una corrida; no se tratan las consultas internas como
+réplicas independientes. OpenSearch con $n=100$
+produjo una diferencia media de 0,020 ms, $d_z=0,002$ y $p_{Holm}=0,993$: el resultado
+es no concluyente y se conserva como resultado negativo, no como excepción editorial.
+
+Como comparación complementaria, un experimento algorítmico controlado contrasta siete
+estrategias: consulta del documento, índice nativo, vista materializada, CQRS,
+reconstrucción por eventos, proyección sin contrato y proyección COBRIA. El conjunto
+contiene 630 observaciones (siete estrategias, tres escalas y treinta repeticiones) y
+registra estadísticas de tiempos y medidas de recursos del arnés. Las etiquetas de
+estrategia representan modelos algorítmicos de esas opciones, no despliegues completos
+de CQRS, vistas o procesamiento por eventos. Al ejecutarse en un único proceso, no se
+interpreta como comparación entre motores ni demuestra un efecto causal del contrato.
+
+Esta evidencia apoya viabilidad estructural y ejecutable. No demuestra beneficio
+universal de rendimiento, productividad humana ni seguridad exhaustiva. Las cifras de
+controles SQL históricos permanecen segregadas y no alimentan el resumen ni las
+conclusiones.
+
+\section{Proposiciones verificables}
+
+El contrato permite derivar propiedades que un arnés puede intentar refutar. No se
+presentan como teoremas universales del almacenamiento distribuido, sino como
+obligaciones de una implementación COBRIA.
+
+\subsection{Autoridad única}
+
+Sea $w(x)$ una operación que cambia el estado de dominio de $x$. Para cualquier
+proyección $P_i$, una operación válida satisface:
+\[
+w(x)\Rightarrow w(C_x)\land \neg w_{autoridad}(P_i(x)).
+\]
+Una interfaz administrativa que modifica directamente el derivado viola la propiedad,
+aunque luego intente sincronizar la fuente. La prueba combina análisis estático de
+dependencias con una escritura adversarial contra el adaptador.
+
+\subsection{Aislamiento previo a recuperación}
+
+Para una identidad $a$ y ámbito autorizado $s_a$, el conjunto candidato cumple:
+\[
+Cand(a,q)\subseteq \{x\mid scope(x)=s_a\land permit(a,x)\}.
+\]
+La condición se aplica antes de similitud, orden, caché o ensamblado de contexto.
+Las pruebas pueden comprobar la exclusión de candidatos y contenidos ajenos en esas
+rutas. No demuestran ausencia de canales laterales temporales: esa propiedad requiere
+un modelo de amenaza y mediciones específicos, fuera de la evaluación actual.
+
+\subsection{Reconstrucción equivalente}
+
+Para una versión congelada $v$, política $\theta$ y corte $t$, la reconstrucción se
+acepta cuando:
+\[
+e_i\bigl(P_i^{activo},r_i(C_{\leq t},\theta,v)\bigr)=1.
+\]
+El verificador puede comparar igualdad exacta, conjunto ordenado, tolerancia numérica o
+invariantes de dominio. La tolerancia debe declararse antes de observar divergencias.
+
+\subsection{Monotonicidad de revisión}
+
+Si $rev(x')<rev(C_x)$, el procesamiento de $x'$ no puede reducir la revisión visible ni
+reaplicar un efecto no conmutativo. La propiedad cubre entregas fuera de orden,
+reintentos y restauraciones parciales.
+
+\section{Modelo de decisión multidimensional}
+
+Una proyección no se justifica únicamente por latencia. Se define el vector:
+\[
+D_i=\langle \Delta L,\Delta O,\Delta B,\Delta S,\Delta F,\Delta R,\Delta H\rangle,
+\]
+donde $L$ es latencia, $O$ operaciones facturables, $B$ bytes, $S$ almacenamiento,
+$F$ frescura, $R$ riesgo operacional y $H$ esfuerzo humano. Los tres primeros pueden
+medirse automáticamente; los últimos requieren objetivos, incidentes y estudios humanos.
+
+La frontera temporal simplificada usa consultas $Q$, escrituras $W$, ahorro de lectura
+$\Delta q$ y costo adicional $\Delta w$:
+\[
+Q\Delta q>W\Delta w.
+\]
+Esta desigualdad no decide por sí sola. Si una proyección duplica información sensible,
+incumple frescura o carece de reparación, se rechaza aunque el tiempo agregado resulte
+favorable. El valor del modelo es obligar a declarar dimensiones y evitar que una
+mediana aislada se convierta en recomendación arquitectónica.
+
+\begin{table}[H]\centering
+\caption{Preguntas de decisión antes de adoptar una proyección.}
+\begin{tabularx}{\textwidth}{p{3.3cm}X X}\toprule
+Dimensión & Evidencia mínima & Señal para simplificar\\\midrule
+Lectura & percentiles pareados y costo & índice canónico cumple el objetivo\\
+Escritura & operaciones, eventos y convergencia & amplificación supera presupuesto\\
+Frescura & atraso y distribución temporal & consumidor exige lectura inmediata\\
+Reparación & ensayo total e incremental & reconstrucción no es repetible\\
+Privacidad & pruebas negativas por ámbito & derivado duplica campos innecesarios\\
+Operación & responsable, alertas e incidentes & nadie posee o utiliza la proyección\\
+\bottomrule\end{tabularx}\end{table}
+
+\section{Ejemplo de aplicación neutral}
+
+Como escenario de diseño, no resultado experimental, considérese una colección de
+actividades con documentos heterogéneos, diez ámbitos y una
+pantalla que muestra únicamente identidad, fecha, estado y resumen. La fuente canónica
+conserva además reglas, multimedia, revisión y procedencia. El equipo debe comprobar
+si la consulta indexada cumple el objetivo antes de atribuir a una proyección un
+beneficio. Ninguna cifra de este escenario se presenta como observación de R7.
+
+La ficha COBRIA no ordena crear una copia. Primero define la consulta y congela el índice
+canónico. Después propone una proyección estrecha con los cuatro campos visibles,
+revisión, fuente y versión. P1 compara ambas rutas; P2 mide la actualización; R1 elimina
+y reconstruye la candidata; S1 intenta cruzar ámbitos; A1 verifica que un conjunto
+analítico pueda enlazar cada registro con el documento de origen.
+
+Tres resultados son posibles. Si la consulta canónica satisface costo y latencia, se
+descarta la proyección. Si la proyección mejora lectura pero rompe frescura o reparación,
+se corrige antes de publicarla. Solo si cumple el vector de decisión se adopta, con fecha
+de revisión y criterio de retiro. El ejemplo muestra que COBRIA es un proceso de
+decisión, no una instrucción de duplicar.
+
+El paquete de réplica incorpora además una aplicación mínima de observaciones de
+biodiversidad. Se organiza en dominio, aplicación, puertos e infraestructura; exige
+ámbito antes del acceso, rechaza revisiones obsoletas, aplica idempotencia ligada a la
+huella de entrada y reconstruye un resumen por especie. Las pruebas funcionales cubren
+registro válido, autorización previa, repetición sin duplicado, conflicto de clave,
+monotonicidad y equivalencia tras retirar y regenerar la proyección. Su función es
+pedagógica y de transferencia: no sustituye los experimentos P1--A1.
+
+\section{Trazabilidad entre hipótesis y artefactos}
+
+\begin{table}[H]\centering
+\caption{Matriz de trazabilidad del artículo.}
+\begin{tabularx}{\textwidth}{p{1.7cm}p{3.1cm}p{3.2cm}X}\toprule
+Hipótesis & Riesgo & Prueba & Evidencia requerida\\\midrule
+HN1 & autoridad paralela & R1 y escritura adversarial & equivalencia y rechazo directo\\
+HN2 & fuga entre ámbitos & S1 & cero candidatos cruzados\\
+HN3 & duplicados o regresión & repetición y revisión vieja & un efecto y revisión monotónica\\
+HN4 & producto irreproducible & A1 & manifiesto, huella y procedencia\\
+HN5 & costo sin beneficio & P1 y P2 & vector pareado por región de carga\\
+\bottomrule\end{tabularx}\end{table}
+
+La matriz evita que una métrica secundaria sustituya la hipótesis. Por ejemplo, una
+reconstrucción rápida no apoya HN1 si produce documentos distintos; una precisión alta
+no apoya HN2 si el conjunto candidato contenía material prohibido.
+
+\section{Plan de análisis y ciencia abierta}
+
+\COBRIAAnalisisSeparado
+
+El paquete de réplica debe incluir protocolo, enmiendas, generador, adaptadores,
+manifiestos, eventos crudos, análisis, tablas y entorno. Las huellas enlazan cada figura
+con sus entradas. Una corrida se descarta únicamente por reglas congeladas: manifiesto
+incompleto, pérdida de equivalencia previa a la medición, interferencia externa registrada
+o fallo del arnés. Los datos descartados se conservan fuera del conjunto inferencial.
+
+La revisión independiente examinará equivalencia de configuraciones, unidad inferencial,
+exclusiones y correspondencia entre evidencia y afirmaciones. R7 ya reproduce sus tablas
+desde eventos crudos mediante un análisis congelado. Continúan pendientes una réplica
+externa independiente, un estudio de transferencia y el doble cribado bibliográfico.
+
+\section{Discusión}
+
+La reconstruibilidad cambia la naturaleza de una copia: deja de ser un activo que debe
+protegerse manualmente y se convierte en un producto regenerable con contrato. El ámbito
+explícito obliga a comprobar la autorización también al optimizar y al recuperar; en R7,
+S1 lo ensayó en el adaptador, no frente a un proveedor de identidad. La
+procedencia continua conecta operación, analítica e inteligencia artificial.
+
+El costo es real: más metadatos, observabilidad, almacenamiento, eventos y disciplina.
+Por ello COBRIA incorpora un criterio de retiro. Una proyección sin objetivo,
+responsable, verificador o uso suficiente debe eliminarse. En sistemas pequeños, la
+mejor decisión puede ser conservar solo documentos canónicos bien indexados.
+
+\section{Transferencia del resultado científico}
+
+La especificación, el artículo y los materiales educativos cumplen funciones distintas.
+La especificación define obligaciones de conformidad; este artículo delimita la
+contribución y su evidencia; el documento maestro conserva el desarrollo metodológico;
+y el libro junto con el sitio enseñan a aplicar las decisiones. Esta separación evita
+que una analogía pedagógica se interprete como norma o que una guía de programación se
+presente como resultado experimental.
+
+Para reducir divergencia editorial, el libro y el sitio se derivan de un currículo
+estructurado común con diecisiete partes, 85 lecciones y 30 laboratorios: primeros pasos,
+fundamentos, arquitectura, capas y carpetas, código,
+bases de datos, Core, patrones, interfaces, documentación, seguridad, calidad, nube,
+analítica e inteligencia artificial, aplicación completa, herramientas y evidencia.
+Cada lección usa una estructura repetible: situación, explicación sencilla, pasos,
+ejemplo, error frecuente y evidencia observable. El caso conductor de biodiversidad es
+neutral y enlaza reglas, documentos NoSQL, pruebas adversariales, operación y
+recuperación con procedencia.
+
+Esta estrategia constituye un artefacto de transferencia, no evidencia de facilidad de
+aprendizaje. La afirmación de que personas principiantes pueden comprender o implementar
+COBRIA requiere un estudio con participantes, tareas, medición de errores, tiempo,
+consultas al autor y análisis ético apropiado. Mientras ese estudio no exista, el
+material solo demuestra cobertura, consistencia entre formatos, rutas navegables y
+disponibilidad de una ruta práctica; no demuestra eficacia educativa ni productividad
+humana.
+
+\section{Amenazas a la validez}
+
+\input{editorial/generated/ecosistema-13-14/interpretacion.tex}
+
+Los perfiles comparten autoría y ecosistema. Los emuladores no reproducen todas las
+cuotas, particiones, regiones o costos administrados. La inspección no sustituye
+ejecución; los datos sintéticos pueden omitir errores históricos; y las pruebas
+automáticas no prueban comprensión humana. Se requieren réplica externa, revisión
+independiente y estudio con desarrolladores ajenos a los casos.
+
+\section{Conclusión}
+
+\COBRIAConclusionCientifica
+
+\section*{Declaraciones}
+
+\paragraph{Financiación.} Este trabajo no recibió financiación específica de organismos
+públicos, comerciales ni sin fines de lucro.
+
+\paragraph{Conflictos de interés.} El autor declara no tener conflictos de interés
+financieros. Los dos sistemas estudiados, de operación hotelera y de eventos y multimedia,
+son proyectos propios del autor. Que el autor haya participado en su desarrollo se
+trata como amenaza a la validez y se mitiga con commits congelados, criterios declarados y
+evidencia reproducible.
+
+\paragraph{Contribuciones del autor (CRediT).} \ifnum\blindreview=1 Autor anonimizado\else\COBRIAAutor\fi: conceptualización,
+metodología, software, validación, análisis formal, investigación, curación de datos,
+redacción del borrador original, redacción (revisión y edición) y visualización.
+
+\paragraph{Uso de asistencia de inteligencia artificial.} Durante la preparación de este
+trabajo el autor utilizó asistentes de inteligencia artificial generativa (Claude, de
+Anthropic, y Codex, de OpenAI) para apoyar la redacción y edición de textos, la escritura y
+revisión de código y pruebas, y la auditoría y verificación de coherencia del paquete. No se
+usaron para el diseño del estudio, el análisis de datos ni la interpretación de resultados.
+El autor revisó y editó todo el contenido y asume plena responsabilidad por la publicación.
+El artículo no contiene ilustraciones generadas con inteligencia artificial.
+
+\paragraph{Disponibilidad de datos y código.} La especificación, el arnés de réplica, los
+datos derivados y los manifiestos están en \ifnum\blindreview=1 un repositorio público omitido para la revisión ciega\else\url{https://github.com/billy-una/cobria}\fi; la
+candidata citada se identifica por su etiqueta y su commit. El código propio se distribuye
+con licencia Apache-2.0 y el contenido con CC BY 4.0. Los repositorios estudiados no se
+redistribuyen: se conservan enlaces, huellas, rutas y observaciones analíticas.
+
+\printbibliography
+\end{document}

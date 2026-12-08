@@ -1,0 +1,40 @@
+# COBRIA
+
+COBRIA es una propuesta independiente de Billy Jak Cordero Porras para construir software comprensible, verificable y recuperable, con especialización científica en sistemas NoSQL documentales. No es un estándar oficial ni una certificación.
+
+Estado: 1.0.0-rc12, Candidata pública RC12, 2026-12-07.
+
+## Currículo público
+
+- /comenzar — Primeros pasos: Abre una terminal, ejecuta una aplicación pequeña en memoria y comprueba qué ocurre cuando una entrada es válida, repetida o rechazada.
+- /fundamentos — Fundamentos de software: Aprende el vocabulario mínimo para hablar de datos, reglas, contratos y evidencia sin depender de tecnicismos.
+- /arquitectura — Arquitectura de software: La arquitectura no es un dibujo elegante: son decisiones que limitan dependencias y hacen posible cambiar una pieza sin romper todas las demás.
+- /capas — Capas, carpetas y responsabilidades: Organiza el proyecto para que una persona pueda encontrar una regla, una entrada o un adaptador sin adivinar.
+- /codigo — Código, nombres y comentarios: Escribe código que explique la intención, reserva comentarios para decisiones y produce errores que ayuden a actuar.
+- /datos — Bases de datos y diccionario de datos: Diseña documentos NoSQL desde reglas y consultas; documenta significado, tiempo, ámbito y evolución desde el primer campo.
+- /core — COBRIA Core: Aplica autoridad, ámbito, revisión, reconstrucción y procedencia en sistemas documentales sin imponer un proveedor.
+- /patrones-diseno — Patrones de diseño: Usa patrones como respuestas comparables a tensiones repetidas, no como adornos ni recetas obligatorias.
+- /api-ux — API, experiencia e internacionalización: Una interfaz correcta comunica estados, errores y decisiones en el idioma del usuario sin filtrar detalles internos.
+- /documentacion — Documentación y comunicación: Documenta para que otra persona pueda comprender, ejecutar, operar y modificar el sistema sin depender de una conversación privada.
+- /seguridad — Seguridad y privacidad: Protege cada flujo con identidad, capacidad, ámbito, validación, mínimo privilegio y evidencia sin prometer seguridad absoluta.
+- /calidad — Calidad, pruebas y rendimiento: Convierte requisitos en pruebas y optimiza a partir de mediciones comparables, no de intuiciones.
+- /operaciones — Nube, ambientes y operaciones: Diseña desarrollo, pruebas, staging y producción como ambientes aislados que promueven el mismo artefacto y pueden recuperarse.
+- /ia — Analítica e inteligencia artificial: Prepara conjuntos, características, recuperación y herramientas con procedencia, separación temporal, ámbito y abstención.
+- /construir — Aplicación completa: Una aplicación neutral conecta requisitos, carpetas, documentos, API, seguridad, pruebas, operación e IA en un recorrido ejecutable.
+- /herramientas — Herramientas para personas e IA: Automatiza generación, validación y auditoría sin sobrescribir trabajo, ocultar diferencias ni convertir una herramienta en autoridad.
+- /evidencia — Evidencia, evolución y publicación: Termina el proyecto enlazando afirmaciones, requisitos, pruebas, resultados, límites y versiones sin presentar una propuesta como estándar oficial.
+
+## Recursos
+
+- /explorar — búsqueda en 85 lecciones, treinta patrones, 30 laboratorios y 12 prácticas de operación.
+- /sintomas — problemas reconocibles en un sistema y el patrón por el que empezar.
+- /construir#practicas-construir — organización, diccionario, caché, offline, telemetría y entrega; cinco mecanismos tienen ejemplo local ejecutable.
+- /laboratorio — prácticas verificables con solución orientativa.
+- /evidencia — resultados, límites y trabajo externo pendiente.
+- /recursos — especificación, artículo, maestro, libro, cuaderno y anexo con huellas.
+
+Al resumir COBRIA, distinga norma, evidencia, enseñanza y trabajo pendiente. Remita a la URL original para conservar versión, alcance y contexto.
+
+## Empezar sin experiencia
+
+- /comenzar/desde-cero — once unidades con archivos ejecutables, cambios del lector, fallos provocados, recuperación y soluciones.

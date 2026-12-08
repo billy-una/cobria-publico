@@ -1,0 +1,65 @@
+{
+  "name": "cobria-replication",
+  "version": "1.2.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "files": [
+    "src/",
+    "resources/",
+    "templates/",
+    "README.md",
+    "LICENSE",
+    "DATA-LICENSE",
+    "CITATION.cff",
+    "SBOM.cdx.json"
+  ],
+  "bin": {
+    "cobria": "src/cli.mjs"
+  },
+  "scripts": {
+    "prepack": "node scripts/prepare-toolkit-resources.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "pilot": "node scripts/run-experiments.mjs --mode pilot",
+    "experiment": "node scripts/run-experiments.mjs --mode full",
+    "analyze": "python3 analysis/analyze.py",
+    "all": "npm test && npm run nosql:conformance && npm run nosql:report && npm run statistics",
+    "nosql:conformance": "node scripts/run-nosql-conformance.mjs",
+    "nosql:report": "python3 analysis/generate_nosql_report.py",
+    "statistics": "python3 analysis/statistics_core11.py",
+    "statistics:distributed": "python3 analysis/statistics_core12_distributed.py",
+    "sbom": "node scripts/generate-sbom.mjs",
+    "analytics-ai:core11": "node scripts/run-analytics-ai-core11.mjs",
+    "baselines:core11": "node scripts/run-baselines-core11.mjs",
+    "resilience:core11": "node scripts/run-resilience-core11.mjs",
+    "failure-bank:core12": "node scripts/run-failure-bank-core12.mjs",
+    "concurrency:core12": "node scripts/run-concurrency-core12.mjs",
+    "distributed:core12": "node scripts/run-distributed-core12.mjs",
+    "ai-eval": "node scripts/run-ai-evaluation.mjs",
+    "longitudinal": "node scripts/analyze-longitudinal.mjs",
+    "context-figures": "python3 analysis/generate_context_figures.py",
+    "alternatives:core13": "node --expose-gc scripts/run-alternatives-comparison.mjs",
+    "performance:phase15": "node --expose-gc scripts/run-alternatives-comparison.mjs",
+    "context:agent": "node scripts/generate-agent-context.mjs",
+    "editorial:sync": "node scripts/sync-editorial.mjs",
+    "editorial:check": "node scripts/sync-editorial.mjs --check",
+    "release:phase18": "node scripts/build-phase18-package.mjs",
+    "traceability": "node scripts/generate-traceability.mjs",
+    "statistics:core13": "python3 analysis/statistics_core13_confirmatory.py",
+    "confirmatory:r7": "node scripts/run-r7-confirmatory.mjs",
+    "environment:r7": "node scripts/capture-r7-environment.mjs",
+    "statistics:r7": "python3 analysis/statistics_r7.py"
+  },
+  "dependencies": {
+    "lokijs": "1.5.12",
+    "mongodb": "7.6.0",
+    "pouchdb": "9.0.0"
+  },
+  "overrides": {
+    "uuid": "11.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "typescript": "5.9.3"
+  }
+}

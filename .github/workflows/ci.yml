@@ -1,0 +1,168 @@
+name: COBRIA CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      verify_references:
+        description: "Ejecutar auditoría autorizada de repositorios de referencia"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cobria-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  public-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22.x"
+      - name: Herramientas públicas
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y latexmk biber texlive-latex-extra texlive-bibtex-extra texlive-lang-spanish texlive-fonts-recommended texlive-fonts-extra poppler-utils ghostscript
+          python -m pip install -r requirements-build.txt
+          npm ci --prefix replication
+          npm ci --prefix sitio
+          npm ci --prefix libro-cobria
+          cd libro-cobria && npx playwright install --with-deps chromium
+      - name: Construcción sin referencias privadas
+        run: make construir-publico
+      - name: Regresión HTTP del servidor construido
+        run: node replication/scripts/review-pc8-server.mjs "$GITHUB_WORKSPACE/sitio"
+      - name: Evidencia pública local al runner
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cobria-public-build
+          path: |
+            output/pdf/
+            output/review/
+
+  publication-candidate:
+    if: github.event_name == 'workflow_dispatch' && inputs.verify_references
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: cobria
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: cobria
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Comprobar acceso autorizado a referencias
+        env:
+          REFERENCE_TOKEN: ${{ secrets.COBRIA_REFERENCE_TOKEN }}
+        run: |
+          if [ -z "$REFERENCE_TOKEN" ]; then
+            echo "::error::Falta COBRIA_REFERENCE_TOKEN de solo lectura para los repositorios de referencia; no se omiten las fases 21–25."
+            exit 1
+          fi
+      - name: Referencia CRM hotel (solo inspección)
+        uses: actions/checkout@v4
+        with:
+          repository: billy-una/CRMHOTEL
+          ref: b7b0f8e83871df1220865931f53424d8dd39772c
+          path: references/CRMHOTEL_NUEVO
+          token: ${{ secrets.COBRIA_REFERENCE_TOKEN }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Referencia balonmano (solo inspección)
+        uses: actions/checkout@v4
+        with:
+          repository: billy-una/BSHandball
+          ref: 10f497384f5a7ea2456aee32623194ea02924186
+          path: references/BSHandball
+          token: ${{ secrets.COBRIA_REFERENCE_TOKEN }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            cobria/replication/package-lock.json
+            cobria/sitio/package-lock.json
+            cobria/libro-cobria/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22.x"
+      - name: Dependencias de documentos
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y latexmk biber texlive-latex-extra texlive-bibtex-extra texlive-lang-spanish texlive-fonts-recommended texlive-fonts-extra poppler-utils
+          python -m pip install --disable-pip-version-check -r requirements-build.txt
+      - name: Dependencias Node
+        run: |
+          npm ci --prefix replication
+          npm ci --prefix sitio
+          npm ci --prefix libro-cobria
+          cd libro-cobria && npx playwright install --with-deps chromium
+      - name: Construcción doble de RC2 desde clones limpios
+        run: python3 replication/scripts/build-remediation-r9.py --reference-root "$GITHUB_WORKSPACE/references"
+      - name: Compuerta local de RC2
+        run: make verificar-r9
+      - name: Auditoría de dependencias completa
+        run: |
+          npm audit --prefix replication --audit-level=high
+          npm audit --prefix sitio --audit-level=high
+      - name: Evidencia de construcción
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cobria-candidate-evidence
+          if-no-files-found: warn
+          path: |
+            cobria/output/release/ecosistema-1.0.0-rc2/**
+
+  package-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Comprobar el manifiesto conservado sin regenerarlo
+        run: make verificar-pc0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: replication-manifest
+          path: replication/RELEASE-MANIFEST.json
+
+  infrastructure-config:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar configuración de infraestructura
+        run: docker compose -f replication/infrastructure/docker-compose.core12.yml config

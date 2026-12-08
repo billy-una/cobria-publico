@@ -1,0 +1,10 @@
+{
+  "schemaVersion":"1.0.0",
+  "phase":21,
+  "state":"retired-pc9",
+  "retiredOn":"2026-12-01",
+  "reason":"sistema de terceros retirado del estudio; no se menciona",
+  "contracts":8,
+  "operationallyValidated":0,
+  "next":"manifest-driven-adoption-assessment"
+}

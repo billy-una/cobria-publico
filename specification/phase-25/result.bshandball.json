@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0.0",
+  "method": "cobria-dimensional-evidence-v1",
+  "project": {
+    "commit": "10f497384f5a7ea2456aee32623194ea02924186",
+    "sourceMode": "git-ref"
+  },
+  "contract": "ENG-007",
+  "dimensions": [
+    {
+      "id": "boundary",
+      "description": "frontera explícita del legado",
+      "satisfied": true,
+      "evidence": [
+        {
+          "path": "documentacion/DEVELOPMENT/MODULES/CLIPS_LEGACY_BOUNDARY.md",
+          "exists": true,
+          "sha256": "7d34ceeebce625ec0149f58a68ce603df24ac2e9a4327a662cd240005617da85",
+          "tokens": [
+            {
+              "token": "frontera legacy",
+              "found": true
+            },
+            {
+              "token": "fallback legacy",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-growth",
+      "description": "control verificable contra crecimiento",
+      "satisfied": true,
+      "evidence": [
+        {
+          "path": "src/server/scripts/audit-architecture-hardening.mjs",
+          "exists": true,
+          "sha256": "e3565e6a7b156750cfa177d63e3b39aa578cadb3112d9302c25c184271cd9bd1",
+          "tokens": [
+            {
+              "token": "legacy clips router is frozen",
+              "found": true
+            },
+            {
+              "token": "exceeded its frozen size budget",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retirement",
+      "description": "condición o ruta de retiro",
+      "satisfied": true,
+      "evidence": [
+        {
+          "path": "documentacion/DEVELOPMENT/MODULES/CLIPS_LEGACY_BOUNDARY.md",
+          "exists": true,
+          "sha256": "7d34ceeebce625ec0149f58a68ce603df24ac2e9a4327a662cd240005617da85",
+          "tokens": [
+            {
+              "token": "se elimina únicamente después",
+              "found": true
+            },
+            {
+              "token": "todos sus",
+              "found": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "required": 3,
+    "satisfied": 3,
+    "strictStatus": "supported-structural"
+  },
+  "interpretation": "Resultado estructural de una propuesta; no certifica operación, calidad ni conformidad oficial."
+}

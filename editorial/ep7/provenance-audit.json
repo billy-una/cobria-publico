@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "1.0.0",
+  "date": "2026-10-23",
+  "sourceSha256": {
+    "LICENSE": "c81ddbda0ed033a38e65ddb75c004fbc0e036226be2a9540b340edd2754d0472",
+    "LICENSE-CODE.txt": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47",
+    "LICENSE-CONTENT.md": "a69def581ef99bea019586989dbda7e60d81aa4ba15b89ba143e223f0578055a",
+    "LICENSES.md": "75985af12119a2f0bf3810b8379146d2a2b97993fbc6a4e4586ade4a3401ba18",
+    "PROVENANCE.md": "5271ee739f21e0fddf27dbda6a17004c616b45411e19f227ff62b02cc0533b66",
+    "editorial/provenance.json": "45c1167b64656fb45595dc36cda782f4eaece48855f1bb24825ca8dd71353b05",
+    "editorial/fonts.json": "1b74deb734a1af7f7cfc60dff3d1e0d97d0c2cc3e38cadd685f2d8baef7fec30",
+    "editorial/fonts-static.json": "c98c79a67f44fd58bd607b775822195b7cc65e0246363b2aee4abbea01f63d76",
+    "replication/SBOM.cdx.json": "eaaa6bfdc2f19018b49a7e7c594667e32a450f27f030dd067d91dc4866a2251f",
+    "replication/package-lock.json": "a49e63b177cbbcc6269d033fec07b04253221b674d4065aa585b8f288a671e72",
+    "libro-cobria/package-lock.json": "d468366590cfacdfc9470b4b5fb4556dce988edcd2ea251467cdb30ff0fd7fda",
+    "sitio/package-lock.json": "2aa47234e592762089ff4a94279f49ba16c0d9d7e384616d851b776c849a9aa9",
+    "referencias.bib": "5a4715403883bd6e94835d02e72309bbd3ba27e17005af2b9a5450aa02235d51",
+    "editorial/ep7/selection.json": "49fe7157c8f05772704d72590a083595114bc893b9febc34f55ae770b433e24d",
+    "editorial/ep7/link-check.json": "ce0e2e6b7457a37ab472853206ff3c54476ef809d9f2c63cca3ba89b2152166b"
+  },
+  "assets": [
+    {
+      "path": "sitio/public/og.png",
+      "bytes": 35188,
+      "sha256": "8e0fd73190c843a2d763004000ef8669faba039667f3e9119f7ea2fd452f25d1",
+      "source": null,
+      "method": "authored-typographic",
+      "license": "CC-BY-4.0",
+      "generationReceipt": null
+    },
+    {
+      "path": "sitio/public/favicon.svg",
+      "bytes": 476,
+      "sha256": "67fe3115a887187dd722859cb8adc91154470334439e11a2a7828619cdff8f97",
+      "source": null,
+      "method": "authored-vector",
+      "license": "CC-BY-4.0",
+      "generationReceipt": null
+    },
+    {
+      "path": "archivo/artefactos/pdf/COBRIA-articulo-nosql-ampliado.pdf",
+      "bytes": 167332,
+      "sha256": "7a6b6e725ecc59317f7ca8e310b79f6502ae9c346c7e98d44ed7556d73bf72a7",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    },
+    {
+      "path": "archivo/artefactos/pdf/COBRIA-articulo-nosql-auditado.pdf",
+      "bytes": 167380,
+      "sha256": "0b9a66c8660086c63a12de211bc715f23495356096aecb0965426e48858cfde8",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    },
+    {
+      "path": "archivo/artefactos/pdf/COBRIA-maestro-nosql-ampliado.pdf",
+      "bytes": 1013934,
+      "sha256": "2fea4fdcc3ada869b0b9a9dd473c30668fd26823ae38c6bae260e25820df522e",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    },
+    {
+      "path": "archivo/artefactos/paquetes/COBRIA-Core-1.0-paquete-revision.zip",
+      "bytes": 159847,
+      "sha256": "3daef0995b4be3e3dd731dfbcfd24b8d790e2eb4b5e54857b162f631ae606e6d",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    },
+    {
+      "path": "archivo/artefactos/paquetes/COBRIA-Core-1.1-paquete-revision.zip",
+      "bytes": 19040,
+      "sha256": "cde0ae2cffc0aeccb88f3f6fdf255990efd2f9a749941d614dc13e3685d8114b",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    },
+    {
+      "path": "archivo/artefactos/paquetes/COBRIA-Core-1.1-SHA256.txt",
+      "bytes": 434,
+      "sha256": "c243ed16ffb8581f0d6d12177e7afd6360775c6cbb5c0d2ebcc939551a7ed82a",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    },
+    {
+      "path": "archivo/artefactos/paquetes/COBRIA-replication-v2.0.0.zip",
+      "bytes": 147546,
+      "sha256": "754256a8b4b3dbc77c2444f86c36ff71f7830ab3af04d7743f65329ad88a56e1",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    },
+    {
+      "path": "archivo/artefactos/revision-core10/COBRIA-articulo-nosql-ampliado.pdf",
+      "bytes": 155184,
+      "sha256": "ae31e4ba107f1bb90f1b823d3171065156ac154f2d4a407f8aa2567b27daf6ec",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    },
+    {
+      "path": "sitio/public/archivo/COBRIA-documento-maestro-historico.pdf",
+      "bytes": 582550,
+      "sha256": "706632b57b1b4c42478cd08bbeebb8d1d43b22fd5013827675a85096b7ed9f41",
+      "source": null,
+      "method": "artefacto-historico",
+      "license": "segun-fuentes; no se relicencia el artefacto",
+      "generationReceipt": null
+    }
+  ],
+  "fonts": [
+    {
+      "path": "libro-cobria/fonts/Inter-variable.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "bytes": 876576,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/inter/Inter[opsz,wght].ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/Inter-variable.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "bytes": 876576,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/inter/Inter[opsz,wght].ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "bytes": 4377,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/inter/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "bytes": 4377,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/inter/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/RobotoMono-variable.ttf",
+      "sha256": "66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b",
+      "bytes": 183700,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/robotomono/RobotoMono[wght].ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/RobotoMono-variable.ttf",
+      "sha256": "66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b",
+      "bytes": 183700,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/robotomono/RobotoMono[wght].ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/RobotoMono-OFL.txt",
+      "sha256": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215",
+      "bytes": 4395,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/robotomono/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/RobotoMono-OFL.txt",
+      "sha256": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215",
+      "bytes": 4395,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/robotomono/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/BricolageGrotesque-variable.ttf",
+      "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682",
+      "bytes": 408496,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/BricolageGrotesque-variable.ttf",
+      "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682",
+      "bytes": 408496,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/BricolageGrotesque-OFL.txt",
+      "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba",
+      "bytes": 4403,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/bricolagegrotesque/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/BricolageGrotesque-OFL.txt",
+      "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba",
+      "bytes": 4403,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/bricolagegrotesque/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/Manrope-variable.ttf",
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "bytes": 164700,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/manrope/Manrope[wght].ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/Manrope-variable.ttf",
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "bytes": 164700,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/manrope/Manrope[wght].ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/Manrope-OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "bytes": 4387,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/manrope/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/Manrope-OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "bytes": 4387,
+      "source": "https://raw.githubusercontent.com/google/fonts/47d54ca1ebb14fd864695f1d39dc734f39017c33/ofl/manrope/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/Inter-400.ttf",
+      "sha256": "0b59f6b6fc9e8a9ad8032802d1797c4237d9288a3e7b7661517070627b577060",
+      "bytes": 341396,
+      "source": "Inter-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/Inter-400.ttf",
+      "sha256": "0b59f6b6fc9e8a9ad8032802d1797c4237d9288a3e7b7661517070627b577060",
+      "bytes": 341396,
+      "source": "Inter-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/Inter-600.ttf",
+      "sha256": "dd5fd52722848f96b7d79ad9a407e4464a93c012416734ad8265082132a838b8",
+      "bytes": 342660,
+      "source": "Inter-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/Inter-600.ttf",
+      "sha256": "dd5fd52722848f96b7d79ad9a407e4464a93c012416734ad8265082132a838b8",
+      "bytes": 342660,
+      "source": "Inter-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/Inter-700.ttf",
+      "sha256": "1cdab460202df1e658f4e0cf8c90206289effd922716ad0ee68beac56cb6ec53",
+      "bytes": 343104,
+      "source": "Inter-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/Inter-700.ttf",
+      "sha256": "1cdab460202df1e658f4e0cf8c90206289effd922716ad0ee68beac56cb6ec53",
+      "bytes": 343104,
+      "source": "Inter-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/Inter-900.ttf",
+      "sha256": "797d0ae0cd89f15ade5a612526252e8945fb1f20d6fcdd4cf344867a9610233d",
+      "bytes": 343856,
+      "source": "Inter-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/Inter-900.ttf",
+      "sha256": "797d0ae0cd89f15ade5a612526252e8945fb1f20d6fcdd4cf344867a9610233d",
+      "bytes": 343856,
+      "source": "Inter-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/RobotoMono-400.ttf",
+      "sha256": "05950bb3fcaef7aad56ecf0802b37b83fab343e16ae6eeb83df5ca7b97e9a7f9",
+      "bytes": 88120,
+      "source": "RobotoMono-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/RobotoMono-400.ttf",
+      "sha256": "05950bb3fcaef7aad56ecf0802b37b83fab343e16ae6eeb83df5ca7b97e9a7f9",
+      "bytes": 88120,
+      "source": "RobotoMono-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "libro-cobria/fonts/RobotoMono-700.ttf",
+      "sha256": "e670ae7f31a1fdd8df34dfda0ff001df959cb30319bcf368e8679e440c16e6e3",
+      "bytes": 88260,
+      "source": "RobotoMono-variable.ttf",
+      "license": "OFL-1.1"
+    },
+    {
+      "path": "sitio/public/fonts/RobotoMono-700.ttf",
+      "sha256": "e670ae7f31a1fdd8df34dfda0ff001df959cb30319bcf368e8679e440c16e6e3",
+      "bytes": 88260,
+      "source": "RobotoMono-variable.ttf",
+      "license": "OFL-1.1"
+    }
+  ],
+  "classes": {
+    "code": "Apache-2.0",
+    "content": "CC-BY-4.0",
+    "syntheticData": "CC-BY-4.0",
+    "thirdParty": "license-of-origin"
+  },
+  "referenceRepositories": [
+    {
+      "name": "CRMHotel",
+      "url": "https://github.com/billy-una/CRMHOTEL",
+      "commit": "b7b0f8e83871df1220865931f53424d8dd39772c",
+      "rootLicense": "not-declared-at-frozen-commit",
+      "use": "read-only-observation-no-code-copied"
+    },
+    {
+      "name": "BSHandball",
+      "url": "https://github.com/billy-una/BSHandball",
+      "commit": "10f497384f5a7ea2456aee32623194ea02924186",
+      "rootLicense": "not-declared-at-frozen-commit",
+      "use": "read-only-observation-no-code-copied"
+    }
+  ],
+  "limits": [
+    "Inventario técnico y declaración de procedencia, no peritaje legal ni garantía de exclusividad.",
+    "No se deducen herramienta, modelo, fecha o prompt originales de una imagen a partir de su hash.",
+    "Referencias de terceros se enlazan y parafrasean; sus textos, figuras y licencias no pasan a CC-BY-4.0 por ser citados.",
+    "Datos sintéticos y pruebas internas no son participantes ni revisión humana."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "cobria-ecosistema-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/demo.mjs",
+    "test": "node --test",
+    "leccion": "node scripts/leccion.mjs"
+  }
+}

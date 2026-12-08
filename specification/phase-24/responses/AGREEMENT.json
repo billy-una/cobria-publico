@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "state": "received-pending-adjudication",
+  "reviewers": [
+    "R-ARCH24",
+    "R-QAOPS"
+  ],
+  "samples": [
+    "M-02",
+    "M-03"
+  ],
+  "retiredSamples": [
+    "M-01"
+  ],
+  "retirement": "PC-9: muestra de un sistema de terceros retirada el 2026-12-01",
+  "attestationBasis": "self-declared-human-and-coordinator-confirmed-correction",
+  "identityVerification": "not-stored-in-public-repository",
+  "comparisons": [
+    {
+      "sample": "M-02",
+      "decisions": 8,
+      "agreement": 0.875,
+      "cohenKappa": 0.784,
+      "disagreements": [
+        "ENG-007"
+      ]
+    },
+    {
+      "sample": "M-03",
+      "decisions": 8,
+      "agreement": 0.875,
+      "cohenKappa": 0.714,
+      "disagreements": [
+        "ENG-007"
+      ]
+    }
+  ],
+  "global": {
+    "decisions": 16,
+    "agreement": 0.875,
+    "cohenKappa": 0.778,
+    "disagreements": [
+      "M-02-ENG-007",
+      "M-03-ENG-007"
+    ]
+  },
+  "adjudicationRequired": true
+}

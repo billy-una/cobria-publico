@@ -1,0 +1,837 @@
+{
+  "date": "2026-10-25",
+  "pandoc": "pandoc 3.12.1",
+  "scope": "derivación técnica revisable; no certificación de accesibilidad ni validación por lector de pantalla",
+  "documents": [
+    {
+      "id": "articulo",
+      "html": "editorial/ep9/generated/articulo.html",
+      "sourceSha256": {
+        "articulo-cobria.tex": "4e91c8bbe038760e60bdb916ee9b7e8f4abedd06befb6501b2a9c084c6089bdd",
+        "editorial/ep6/evidence-table.tex": "9acb40a6711eef99f9af4a6ccb71192acebb3aa41db37943b25f9500c937a6e3",
+        "editorial/ep6/synthesis.tex": "b984f0123ccf3b054384072d97f033fce35846ecc63f4692926d82081b954300",
+        "editorial/ep7/comparison.tex": "f67596c3b823b1d740b4dda9291c325d81839c7ae36e59463f512f39d04122b9",
+        "editorial/ep7/method.tex": "b77d30a8dd45c31e4734a8cf420614ade3de75873020f8f3c01775dae35caa64",
+        "editorial/ep8/scope.tex": "c4fa1a2d6d00242cfb169e131097d4a53df379db785d78de71f0de6dc9f0a480",
+        "editorial/generated/ecosistema-13-14/interpretacion.tex": "8047d1526642d2aa7d8538c4a4a0aeedf3f938efabe3f2434711bcfe1e13e4db",
+        "editorial/generated/evidence-r7.tex": "613c433665c62cae20246884279650e10e48f405eed209fe525d6a8f348bc939",
+        "editorial/generated/identity.tex": "e16059f2d05d6efa34acf8131fee0339af358e8085a259cb60eb914a86a571a3",
+        "referencias.bib": "5a4715403883bd6e94835d02e72309bbd3ba27e17005af2b9a5450aa02235d51"
+      },
+      "htmlSha256": "37f6cb681747c8a01eaf6facbe8047ed991af278d9db91686d82a7d811b424c9",
+      "diagrams": [
+        {
+          "id": "articulo-01",
+          "sourceSha256": "b3310440314acd1d07f0964040aea699541a645ea640d8339d2b09c70156e0a9",
+          "svg": "editorial/ep9/generated/figuras/articulo-01.svg",
+          "svgSha256": "3c692c9485878e87c58dc10427a63ad76e0b4c5fe78adf0b9e8c1fedfc402359",
+          "nodes": {
+            "u": "Caso de uso",
+            "c": "Documento canónico",
+            "p": "Proyección reconstruible",
+            "d": "Producto de datos",
+            "m": "Metadatos, ámbito y versión"
+          },
+          "connections": [
+            [
+              "u",
+              "c",
+              true,
+              ""
+            ],
+            [
+              "c",
+              "p",
+              true,
+              ""
+            ],
+            [
+              "p",
+              "u",
+              true,
+              ""
+            ],
+            [
+              "p",
+              "d",
+              true,
+              ""
+            ],
+            [
+              "m",
+              "c",
+              true,
+              ""
+            ],
+            [
+              "m",
+              "p",
+              true,
+              ""
+            ],
+            [
+              "m",
+              "d",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        }
+      ],
+      "warnings": ""
+    },
+    {
+      "id": "maestro",
+      "html": "editorial/ep9/generated/maestro.html",
+      "sourceSha256": {
+        "editorial/ep6/evidence-table.tex": "9acb40a6711eef99f9af4a6ccb71192acebb3aa41db37943b25f9500c937a6e3",
+        "editorial/ep6/synthesis.tex": "b984f0123ccf3b054384072d97f033fce35846ecc63f4692926d82081b954300",
+        "editorial/ep7/comparison.tex": "f67596c3b823b1d740b4dda9291c325d81839c7ae36e59463f512f39d04122b9",
+        "editorial/ep7/method.tex": "b77d30a8dd45c31e4734a8cf420614ade3de75873020f8f3c01775dae35caa64",
+        "editorial/ep8/scope.tex": "c4fa1a2d6d00242cfb169e131097d4a53df379db785d78de71f0de6dc9f0a480",
+        "editorial/generated/ecosistema-13-14/interpretacion.tex": "8047d1526642d2aa7d8538c4a4a0aeedf3f938efabe3f2434711bcfe1e13e4db",
+        "editorial/generated/evidence-r7.tex": "613c433665c62cae20246884279650e10e48f405eed209fe525d6a8f348bc939",
+        "editorial/generated/identity.tex": "e16059f2d05d6efa34acf8131fee0339af358e8085a259cb60eb914a86a571a3",
+        "main.tex": "b5963275b799160ea336b7e013d599f389a70b534bb05a056b1fe8e50f170f8e",
+        "partes/antecedente-evaluacion-embebida.tex": "00209c6205feb9c4519c6f7746defc2ed907d1ce4479754a3270bc84f7179173",
+        "partes/parte-i-fundamentos.tex": "6c385dcc2ae314bfbb67b8cd2202e6f81ea7404c3acf7f0a31feb22462a0942d",
+        "partes/parte-ii-diseno-formalizacion.tex": "19f5b03bdf98fa7f4722db02c0555801a2684afcadee7d8ddd7e1dbdbe5e5940",
+        "partes/parte-iii-rendimiento-optimizacion.tex": "2dbdb35db3d6a233aa8177f73cf74c73042ce955e0b4fe3ebd481a9ee34efa36",
+        "partes/parte-iv-analitica-ia.tex": "dac916f67e44de23b883424e04f08f8d3027e55eeed27832a7bdedcdeb3958f1",
+        "partes/parte-r8-evidencia-confirmatoria.tex": "2dacd9cd3e52b764d3e673c2292761154a520e262385858bdbb613d695bbeff4",
+        "partes/parte-v-implementacion-casos.tex": "b4d0dc7aaa75159c2b88fff2730e6c77ecf18ea98708707264dbbb5fdc5ae7df",
+        "partes/parte-vi-evaluacion-nosql.tex": "8e4a6bed35f4c8b019c93b08ed1d3179d835523dc57f4a1d500acbfc3ee7fdde",
+        "partes/parte-vii-sintesis-nosql.tex": "40b467ae0a5dc89f3811cb0eb22bd4ab57c6f2647754a28a94ab19b63cc9b9b9",
+        "partes/parte-viii-anexos-reproducibilidad.tex": "22494bdaa23be7f33a832fed6f4508c8f02c114428e5711f028ad2108c8380b2",
+        "partes/parte-viii-manual-replica-nosql.tex": "b0e86bc58ba38efe0a0415f7be1cf4ff639a06bc0e2363de53de53678cad693a",
+        "portada.tex": "439404da5c1a7e277ce48dee5555efd836219bfeec4676b137fad651eb6a895b",
+        "referencias.bib": "5a4715403883bd6e94835d02e72309bbd3ba27e17005af2b9a5450aa02235d51",
+        "replication/results/context-figures/contratos-ia.tex": "e0035c10add9bb5b5a6aa63c3ea28f92080895ca9a33ee66bab9595c91df48fd"
+      },
+      "htmlSha256": "a4a31377eb88d380f7c070b176a0be39a6ca331a215fa0256d8d6b85a57b21a3",
+      "diagrams": [
+        {
+          "id": "maestro-01",
+          "sourceSha256": "ba9154583fbe7f87c1566217b3a29976b7afe15c7a3450a493bbb3d06c71cb77",
+          "svg": "editorial/ep9/generated/figuras/maestro-01.svg",
+          "svgSha256": "79bd8678aa3a41b458f1a261d5bd4b8890c669e860d009901b6d6b09d1d34fbd",
+          "nodes": {
+            "ui": "Interfaces y consumidores",
+            "uc": "Casos de uso y autorización",
+            "svc": "Servicios, políticas y composición",
+            "repo": "Repositorios / Mapeadores de datos",
+            "canon": "Entidades canónicas",
+            "oper": "Proyecciones operacionales",
+            "anal": "Proyecciones analíticas y de IA"
+          },
+          "connections": [
+            [
+              "ui",
+              "uc",
+              true,
+              ""
+            ],
+            [
+              "uc",
+              "svc",
+              true,
+              ""
+            ],
+            [
+              "svc",
+              "repo",
+              true,
+              ""
+            ],
+            [
+              "repo",
+              "canon",
+              true,
+              ""
+            ],
+            [
+              "canon",
+              "oper",
+              true,
+              "deriva"
+            ],
+            [
+              "canon",
+              "anal",
+              true,
+              "deriva"
+            ],
+            [
+              "oper",
+              "canon",
+              true,
+              "verificación y reconstrucción"
+            ],
+            [
+              "anal",
+              "canon",
+              true,
+              "linaje y reconstrucción"
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-02",
+          "sourceSha256": "91d784addfbd3dcd21c8a1de1c778ac96d45163ac6472a3f869995201c1754bf",
+          "svg": "editorial/ep9/generated/figuras/maestro-02.svg",
+          "svgSha256": "250f233f63a412a1611d9d44edc3c4f6f9c422950178f2322e65f8af102347d6",
+          "nodes": {
+            "present": "Presentación, API y consumidores",
+            "use": "Casos de uso: intención, autorización e idempotencia",
+            "service": "Servicios de dominio y aplicación",
+            "repo": "Repositorios / Mapeadores de datos",
+            "canonical": "Entidades canónicas",
+            "storage": "Pasarela de almacenamiento y motor NoSQL",
+            "meta": "COBRIA Metadatos",
+            "proj": "Gestores de proyecciones",
+            "gov": "Auditoría y gobierno"
+          },
+          "connections": [
+            [
+              "present",
+              "use",
+              true,
+              ""
+            ],
+            [
+              "use",
+              "service",
+              true,
+              ""
+            ],
+            [
+              "service",
+              "repo",
+              true,
+              ""
+            ],
+            [
+              "repo",
+              "canonical",
+              true,
+              ""
+            ],
+            [
+              "canonical",
+              "storage",
+              true,
+              ""
+            ],
+            [
+              "meta",
+              "use",
+              false,
+              ""
+            ],
+            [
+              "meta",
+              "proj",
+              false,
+              ""
+            ],
+            [
+              "proj",
+              "canonical",
+              false,
+              ""
+            ],
+            [
+              "gov",
+              "canonical",
+              false,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-03",
+          "sourceSha256": "59fd7a66d52feb9c6af7886d114bed8d1fbd4d8b8eb06f9051d31ec3ced53795",
+          "svg": "editorial/ep9/generated/figuras/maestro-03.svg",
+          "svgSha256": "53ca24d410ed59b0b0f6661f34283cb9811392b106e6994cfcbe314ebe572f85",
+          "nodes": {
+            "e1": "Entidad canónica A",
+            "e2": "Entidad canónica B",
+            "idx": "Índice operacional",
+            "sum": "Resumen compuesto",
+            "data": "Conjunto de datos versionado"
+          },
+          "connections": [
+            [
+              "e1",
+              "idx",
+              true,
+              ""
+            ],
+            [
+              "e1",
+              "sum",
+              true,
+              ""
+            ],
+            [
+              "e2",
+              "sum",
+              true,
+              ""
+            ],
+            [
+              "sum",
+              "data",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-04",
+          "sourceSha256": "b7727d9ace12f37d014cef17f4f9b7300426dc94926612b89e89f0147d787a07",
+          "svg": "editorial/ep9/generated/figuras/maestro-04.svg",
+          "svgSha256": "247fd035c37613d625f742acdeda3b64505c174f3a476c906a61c26d95fc68c5",
+          "nodes": {
+            "observe": "Observar telemetría",
+            "analyze": "Analizar costo y carga",
+            "propose": "Proponer cambio",
+            "evaluate": "Evaluar en paralelo",
+            "approve": "Aprobar y versionar",
+            "verify": "Verificar resultado"
+          },
+          "connections": [
+            [
+              "observe",
+              "analyze",
+              true,
+              ""
+            ],
+            [
+              "analyze",
+              "propose",
+              true,
+              ""
+            ],
+            [
+              "propose",
+              "evaluate",
+              true,
+              ""
+            ],
+            [
+              "evaluate",
+              "approve",
+              true,
+              ""
+            ],
+            [
+              "approve",
+              "verify",
+              true,
+              ""
+            ],
+            [
+              "verify",
+              "observe",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-05",
+          "sourceSha256": "517278b9b62bac0df5c69f5c44b809768370bb954951640bfef122aee1e07a3d",
+          "svg": "editorial/ep9/generated/figuras/maestro-05.svg",
+          "svgSha256": "fe4b8ddfde43b040de1488a99ea8137f9591d9cf5c1422082d54723c41742832",
+          "nodes": {
+            "canonical": "Datos canónicos y eventos",
+            "builder": "Constructor de conjuntos de datos versionado",
+            "datosNodo": "Conjunto de datos / Conjunto de características",
+            "model": "Modelo y evaluación",
+            "prediction": "Predicción con evidencia",
+            "usecase": "Caso de uso autorizado"
+          },
+          "connections": [
+            [
+              "canonical",
+              "builder",
+              true,
+              ""
+            ],
+            [
+              "builder",
+              "datosNodo",
+              true,
+              ""
+            ],
+            [
+              "datosNodo",
+              "model",
+              true,
+              ""
+            ],
+            [
+              "model",
+              "prediction",
+              true,
+              ""
+            ],
+            [
+              "prediction",
+              "usecase",
+              true,
+              ""
+            ],
+            [
+              "usecase",
+              "canonical",
+              true,
+              "cambio validado"
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-06",
+          "sourceSha256": "ba56cc12d47c957bcaa470a2fe15ebd61010d6090b570984819dc871febcaf4a",
+          "svg": "editorial/ep9/generated/figuras/maestro-06.svg",
+          "svgSha256": "c091696c23bd7ed0d892c81954fbb7c32214e47e9c4c25c5334c9b6d6e56f9bc",
+          "nodes": {
+            "core": "Núcleo y eventos",
+            "datosNodo": "Constructor de conjuntos de datos",
+            "características": "Registro de características",
+            "models": "Registro de modelos",
+            "retrieval": "Pasarela de recuperación",
+            "usecase": "Caso de uso autorizado",
+            "policy": "Motor de políticas y Registro de evidencias"
+          },
+          "connections": [
+            [
+              "core",
+              "datosNodo",
+              true,
+              ""
+            ],
+            [
+              "datosNodo",
+              "características",
+              true,
+              ""
+            ],
+            [
+              "características",
+              "models",
+              true,
+              ""
+            ],
+            [
+              "models",
+              "retrieval",
+              true,
+              ""
+            ],
+            [
+              "retrieval",
+              "usecase",
+              true,
+              ""
+            ],
+            [
+              "policy",
+              "datosNodo",
+              true,
+              ""
+            ],
+            [
+              "policy",
+              "models",
+              true,
+              ""
+            ],
+            [
+              "policy",
+              "retrieval",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-07",
+          "sourceSha256": "0295e4f17b26f534980363e0a6930dbb39c65dd64f69919f8b3c15eb961744a5",
+          "svg": "editorial/ep9/generated/figuras/maestro-07.svg",
+          "svgSha256": "a0f2fddfe6ef9cd2282e0dead453de250943f1b94652d49dc8ae31ad5c5193ca",
+          "nodes": {
+            "punto-1": "Precisión: 1.0",
+            "punto-2": "Exhaustividad: 1.0",
+            "punto-3": "F1: 1.0"
+          },
+          "connections": [],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-08",
+          "sourceSha256": "8a8d64414af2101e13a4c99ac174cca30ba83d02dd88fc76fc29795a2d7cf598",
+          "svg": "editorial/ep9/generated/figuras/maestro-08.svg",
+          "svgSha256": "3d1542245f5b2819cc9c0c996635614b860e943497f9301bb3aa01ceaeff046e",
+          "nodes": {
+            "asset": "Recurso y metadatos",
+            "extract": "Extractor versionado",
+            "chunks": "Fragmentos / descriptores",
+            "embed": "Modelo de embedding",
+            "index": "Índice semántico",
+            "retrieve": "Recuperación autorizada"
+          },
+          "connections": [
+            [
+              "asset",
+              "extract",
+              true,
+              ""
+            ],
+            [
+              "extract",
+              "chunks",
+              true,
+              ""
+            ],
+            [
+              "chunks",
+              "embed",
+              true,
+              ""
+            ],
+            [
+              "embed",
+              "index",
+              true,
+              ""
+            ],
+            [
+              "index",
+              "retrieve",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-09",
+          "sourceSha256": "9051af56655d78da57c421661693698dd2dc728f0b72596a2ef121700bea2509",
+          "svg": "editorial/ep9/generated/figuras/maestro-09.svg",
+          "svgSha256": "a68c0af4e1110ef9d7b6f5b6d0e6f0bec2dd463701237d289a32896ca9f102df",
+          "nodes": {
+            "object": "Objeto de dominio",
+            "dater": "Dater",
+            "connector": "Conector NoSQL",
+            "base": "Ruta principal",
+            "indexes": "Índices por dimensión",
+            "cache": "Mapa e índices locales"
+          },
+          "connections": [
+            [
+              "object",
+              "dater",
+              true,
+              ""
+            ],
+            [
+              "dater",
+              "connector",
+              true,
+              ""
+            ],
+            [
+              "connector",
+              "base",
+              true,
+              ""
+            ],
+            [
+              "connector",
+              "indexes",
+              true,
+              ""
+            ],
+            [
+              "dater",
+              "cache",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-10",
+          "sourceSha256": "0409aff0e96fecc486d2c6e5e277d27fa7cbcd645990c47238f47845cd783872",
+          "svg": "editorial/ep9/generated/figuras/maestro-10.svg",
+          "svgSha256": "c9849a2fa44a7f72682e067a36a310abe493bc081845fa091241b321257ad9a8",
+          "nodes": {
+            "service": "Servicio / caso de uso",
+            "dater": "Dater base especializado",
+            "mapper": "Modelo y mapa de campos",
+            "connector": "Conector",
+            "store": "Almacenamiento multiinquilino",
+            "cache": "Caché con TTL"
+          },
+          "connections": [
+            [
+              "service",
+              "dater",
+              true,
+              ""
+            ],
+            [
+              "dater",
+              "mapper",
+              true,
+              ""
+            ],
+            [
+              "dater",
+              "connector",
+              true,
+              ""
+            ],
+            [
+              "connector",
+              "store",
+              true,
+              ""
+            ],
+            [
+              "dater",
+              "cache",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        },
+        {
+          "id": "maestro-11",
+          "sourceSha256": "dd4066a1d9601f33aac64f91bb924886f049dc60e331e85bf908d627debd3d7f",
+          "svg": "editorial/ep9/generated/figuras/maestro-11.svg",
+          "svgSha256": "fad3fa7a033755fb9dec778118f66c9c7086d799aa5fd5d3fa7d9d8596a7b786",
+          "nodes": {
+            "heredado": "Consumidor existente",
+            "facade": "Fachada compatible",
+            "usecase": "Nuevo caso de uso",
+            "repo": "Repositorio y Mapeador",
+            "canonical": "Canónico",
+            "projection": "Proyección versionada"
+          },
+          "connections": [
+            [
+              "heredado",
+              "facade",
+              true,
+              ""
+            ],
+            [
+              "facade",
+              "usecase",
+              true,
+              ""
+            ],
+            [
+              "usecase",
+              "repo",
+              true,
+              ""
+            ],
+            [
+              "repo",
+              "canonical",
+              true,
+              ""
+            ],
+            [
+              "canonical",
+              "projection",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        }
+      ],
+      "warnings": ""
+    },
+    {
+      "id": "especificacion",
+      "html": "editorial/ep9/generated/especificacion.html",
+      "sourceSha256": {
+        "referencias.bib": "5a4715403883bd6e94835d02e72309bbd3ba27e17005af2b9a5450aa02235d51",
+        "specification/COBRIA-ECOSISTEMA-1.0.tex": "dc5d7ccddd0393b7e307a66c3f176a3f0ec8ea7ac06c304202da2ab4074344f2",
+        "specification/generated/requirements-1.0.tex": "e1ae1cee72b735100cdeb27aba9474a2117bd8401afce477741357b5cd8fed53",
+        "specification/generated/traceability-1.0.tex": "3fd6caa6b0d974fc3590cffe5101112cb85cb3023a1ae997c09421fc0f5d3a83"
+      },
+      "htmlSha256": "b115cdc1cfb3c258cb6bc948bee3b428ce039703165dae449ab0de2a0ac2b14f",
+      "diagrams": [
+        {
+          "id": "especificacion-01",
+          "sourceSha256": "84e43677c7a2ef08e9d42a9686d69bc793d6f46400cf5ffb7de825d493f2e143",
+          "svg": "editorial/ep9/generated/figuras/especificacion-01.svg",
+          "svgSha256": "a250b027554c9585fb2ffc68a38af68fae9fcf42b9d854e93eaab0d5c958b989",
+          "nodes": {
+            "ausente": "AUSENTE",
+            "construyendo": "CONSTRUYENDO",
+            "candidata": "CANDIDATA",
+            "verificada": "VERIFICADA",
+            "publicada": "PUBLICADA",
+            "retirada": "RETIRADA",
+            "rechazada": "RECHAZADA",
+            "fallida": "FALLIDA"
+          },
+          "connections": [
+            [
+              "ausente",
+              "construyendo",
+              true,
+              ""
+            ],
+            [
+              "construyendo",
+              "candidata",
+              true,
+              ""
+            ],
+            [
+              "candidata",
+              "verificada",
+              true,
+              ""
+            ],
+            [
+              "verificada",
+              "publicada",
+              true,
+              ""
+            ],
+            [
+              "publicada",
+              "retirada",
+              true,
+              ""
+            ],
+            [
+              "candidata",
+              "rechazada",
+              true,
+              ""
+            ],
+            [
+              "construyendo",
+              "fallida",
+              true,
+              ""
+            ],
+            [
+              "fallida",
+              "construyendo",
+              true,
+              ""
+            ],
+            [
+              "rechazada",
+              "construyendo",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        }
+      ],
+      "warnings": ""
+    },
+    {
+      "id": "ciega",
+      "html": "editorial/ep9/generated/ciega.html",
+      "sourceSha256": {
+        "articulo-cobria.tex": "4e91c8bbe038760e60bdb916ee9b7e8f4abedd06befb6501b2a9c084c6089bdd",
+        "editorial/ep6/evidence-table.tex": "9acb40a6711eef99f9af4a6ccb71192acebb3aa41db37943b25f9500c937a6e3",
+        "editorial/ep6/synthesis.tex": "b984f0123ccf3b054384072d97f033fce35846ecc63f4692926d82081b954300",
+        "editorial/ep7/comparison.tex": "f67596c3b823b1d740b4dda9291c325d81839c7ae36e59463f512f39d04122b9",
+        "editorial/ep7/method.tex": "b77d30a8dd45c31e4734a8cf420614ade3de75873020f8f3c01775dae35caa64",
+        "editorial/ep8/scope.tex": "c4fa1a2d6d00242cfb169e131097d4a53df379db785d78de71f0de6dc9f0a480",
+        "editorial/generated/ecosistema-13-14/interpretacion.tex": "8047d1526642d2aa7d8538c4a4a0aeedf3f938efabe3f2434711bcfe1e13e4db",
+        "editorial/generated/evidence-r7.tex": "613c433665c62cae20246884279650e10e48f405eed209fe525d6a8f348bc939",
+        "editorial/generated/identity.tex": "e16059f2d05d6efa34acf8131fee0339af358e8085a259cb60eb914a86a571a3",
+        "referencias.bib": "5a4715403883bd6e94835d02e72309bbd3ba27e17005af2b9a5450aa02235d51",
+        "review/blind-article.tex": "1b4692b19f8cbd43f2a527d173ce36f49aff1a883076782bdf28d597deb18509"
+      },
+      "htmlSha256": "9d8acf7d71c83ea37e96a8d12fa1b521767c94a8101fdfafd21ccb12546c7d88",
+      "diagrams": [
+        {
+          "id": "ciega-01",
+          "sourceSha256": "b3310440314acd1d07f0964040aea699541a645ea640d8339d2b09c70156e0a9",
+          "svg": "editorial/ep9/generated/figuras/ciega-01.svg",
+          "svgSha256": "3c692c9485878e87c58dc10427a63ad76e0b4c5fe78adf0b9e8c1fedfc402359",
+          "nodes": {
+            "u": "Caso de uso",
+            "c": "Documento canónico",
+            "p": "Proyección reconstruible",
+            "d": "Producto de datos",
+            "m": "Metadatos, ámbito y versión"
+          },
+          "connections": [
+            [
+              "u",
+              "c",
+              true,
+              ""
+            ],
+            [
+              "c",
+              "p",
+              true,
+              ""
+            ],
+            [
+              "p",
+              "u",
+              true,
+              ""
+            ],
+            [
+              "p",
+              "d",
+              true,
+              ""
+            ],
+            [
+              "m",
+              "c",
+              true,
+              ""
+            ],
+            [
+              "m",
+              "p",
+              true,
+              ""
+            ],
+            [
+              "m",
+              "d",
+              true,
+              ""
+            ]
+          ],
+          "transcription": "nodos, conexiones, dirección y rótulos extraídos; posición y color no sustituyen significado"
+        }
+      ],
+      "warnings": ""
+    }
+  ]
+}

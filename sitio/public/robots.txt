@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /archivo/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /archivo/
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://cobria-atlas.sectagpt.chatgpt.site/sitemap.xml

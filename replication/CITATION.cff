@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "COBRIA: paquete de reproducción NoSQL"
+message: "Si utiliza este programa o sus resultados sintéticos, cite la versión y el artefacto exactos."
+type: software
+authors:
+  - family-names: "Cordero Porras"
+    given-names: "Billy Jak"
+date-released: 2026-12-07
+version: "1.0.0-rc12"
+license: Apache-2.0
+abstract: "Implementaciones neutrales y adaptadores documentales NoSQL; cargas sintéticas, fallos operacionales, contratos de IA y análisis reproducibles de COBRIA."
+repository-code: "https://github.com/billy-una/cobria"
+url: "https://cobria-atlas.sectagpt.chatgpt.site/evidencia"

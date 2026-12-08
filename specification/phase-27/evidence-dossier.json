@@ -1,0 +1,866 @@
+{
+  "schemaVersion": "1.0.0",
+  "phase": 27,
+  "status": "proposal-evidence-dossier",
+  "officialCertification": false,
+  "method": "cobria-engineering-dimensional-review-queue-v1",
+  "assessments": [
+    {
+      "id": "crmhotel",
+      "source": {
+        "remote": "https://github.com/billy-una/CRMHOTEL.git",
+        "commit": "b7b0f8e83871df1220865931f53424d8dd39772c",
+        "mode": "git-ref"
+      },
+      "contracts": [
+        {
+          "id": "ENG-001",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "states",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/ARCHITECTURE/offline-and-recovery.md",
+                  "sha256": "305c8a9283dfa4aa652df1f48fbb3d4f87f54c25746f5852a9d63ea3333f8fa1",
+                  "observedTokens": [
+                    "estado offline"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "transitions",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/ARCHITECTURE/offline-and-recovery.md",
+                  "sha256": "305c8a9283dfa4aa652df1f48fbb3d4f87f54c25746f5852a9d63ea3333f8fa1",
+                  "observedTokens": [
+                    "estado offline"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "recovery",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/ARCHITECTURE/offline-and-recovery.md",
+                  "sha256": "305c8a9283dfa4aa652df1f48fbb3d4f87f54c25746f5852a9d63ea3333f8fa1",
+                  "observedTokens": [
+                    "estado offline"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-002",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "trusted-context",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "config/transaction-ownership.json",
+                  "sha256": "116f7a438b1ffbaee0d6b2f977dae96921ce172c711d51c4bd0377efdb07a817",
+                  "observedTokens": [
+                    "owner"
+                  ]
+                },
+                {
+                  "path": "documentacion/DECISIONS/ADR-002-transaction-partitioning.md",
+                  "sha256": "150cbc78b157849dfa40c434c70b4994c093fb06c700aecee81d9b9880a0088e",
+                  "observedTokens": [
+                    "transacci"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "single-effect",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "config/transaction-ownership.json",
+                  "sha256": "116f7a438b1ffbaee0d6b2f977dae96921ce172c711d51c4bd0377efdb07a817",
+                  "observedTokens": [
+                    "owner"
+                  ]
+                },
+                {
+                  "path": "documentacion/DECISIONS/ADR-002-transaction-partitioning.md",
+                  "sha256": "150cbc78b157849dfa40c434c70b4994c093fb06c700aecee81d9b9880a0088e",
+                  "observedTokens": [
+                    "transacci"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "traceable-output",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "config/transaction-ownership.json",
+                  "sha256": "116f7a438b1ffbaee0d6b2f977dae96921ce172c711d51c4bd0377efdb07a817",
+                  "observedTokens": [
+                    "owner"
+                  ]
+                },
+                {
+                  "path": "documentacion/DECISIONS/ADR-002-transaction-partitioning.md",
+                  "sha256": "150cbc78b157849dfa40c434c70b4994c093fb06c700aecee81d9b9880a0088e",
+                  "observedTokens": [
+                    "transacci"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-003",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "declared-policy",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/REQUERIMIENTOS/OFFLINE_POLICY.md",
+                  "sha256": "e11c1e25a45e09f4fbe153fc9034c9062806f1a33d1a5257fd97e54dd17d3e83",
+                  "observedTokens": [
+                    "offline"
+                  ]
+                },
+                {
+                  "path": "documentacion/FEATURES/stage-28-async-workers.md",
+                  "sha256": "5ca6851cafd8f7c563799156c6708fc521ed5d0db390a0145dd3027e3d3a44a4",
+                  "observedTokens": [
+                    "dead-letter",
+                    "retry"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "bounded-retry",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/REQUERIMIENTOS/OFFLINE_POLICY.md",
+                  "sha256": "e11c1e25a45e09f4fbe153fc9034c9062806f1a33d1a5257fd97e54dd17d3e83",
+                  "observedTokens": [
+                    "offline"
+                  ]
+                },
+                {
+                  "path": "documentacion/FEATURES/stage-28-async-workers.md",
+                  "sha256": "5ca6851cafd8f7c563799156c6708fc521ed5d0db390a0145dd3027e3d3a44a4",
+                  "observedTokens": [
+                    "dead-letter",
+                    "retry"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "visible-recovery",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/REQUERIMIENTOS/OFFLINE_POLICY.md",
+                  "sha256": "e11c1e25a45e09f4fbe153fc9034c9062806f1a33d1a5257fd97e54dd17d3e83",
+                  "observedTokens": [
+                    "offline"
+                  ]
+                },
+                {
+                  "path": "documentacion/FEATURES/stage-28-async-workers.md",
+                  "sha256": "5ca6851cafd8f7c563799156c6708fc521ed5d0db390a0145dd3027e3d3a44a4",
+                  "observedTokens": [
+                    "dead-letter",
+                    "retry"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-004",
+          "sourceStructuralStatus": "gap",
+          "dimensions": [
+            {
+              "id": "immutable-artifact",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/release-checklist.md",
+                  "sha256": "5bbb654c1e36eeb2a99209c767eb7fe6686b1504a11cd47f6b54492358e78c89",
+                  "observedTokens": [
+                    "rollback"
+                  ]
+                },
+                {
+                  "path": "documentacion/RELEASE/release-35.0.0-evidence.json",
+                  "sha256": "922576bfbf03380b272d946324f500fdaeb73e6a1ffea872aca0f4eab61698d9",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "promotion-gates",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/release-checklist.md",
+                  "sha256": "5bbb654c1e36eeb2a99209c767eb7fe6686b1504a11cd47f6b54492358e78c89",
+                  "observedTokens": [
+                    "rollback"
+                  ]
+                },
+                {
+                  "path": "documentacion/RELEASE/release-35.0.0-evidence.json",
+                  "sha256": "922576bfbf03380b272d946324f500fdaeb73e6a1ffea872aca0f4eab61698d9",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "rollback",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/release-checklist.md",
+                  "sha256": "5bbb654c1e36eeb2a99209c767eb7fe6686b1504a11cd47f6b54492358e78c89",
+                  "observedTokens": [
+                    "rollback"
+                  ]
+                },
+                {
+                  "path": "documentacion/RELEASE/release-35.0.0-evidence.json",
+                  "sha256": "922576bfbf03380b272d946324f500fdaeb73e6a1ffea872aca0f4eab61698d9",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-005",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "minimization",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "functions/src/core/observability/Logger.js",
+                  "sha256": "f97510e63b39fa21453b976e2de6f7f1ffa992c86b0c44edd009b0a18a35d3c3",
+                  "observedTokens": [
+                    "sanit"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "bounded-cardinality",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "functions/src/core/observability/Logger.js",
+                  "sha256": "f97510e63b39fa21453b976e2de6f7f1ffa992c86b0c44edd009b0a18a35d3c3",
+                  "observedTokens": [
+                    "sanit"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "non-blocking",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "functions/src/core/observability/Logger.js",
+                  "sha256": "f97510e63b39fa21453b976e2de6f7f1ffa992c86b0c44edd009b0a18a35d3c3",
+                  "observedTokens": [
+                    "sanit"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-006",
+          "sourceStructuralStatus": "gap",
+          "dimensions": [
+            {
+              "id": "baseline",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/performance-capacity-cost-validation-plan.md",
+                  "sha256": "fe84a2c0f30bfae4fb24539c38546f591f55aaf08d5d63fef73588c86cce1f1e",
+                  "observedTokens": [
+                    "presupuesto"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "budget",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/performance-capacity-cost-validation-plan.md",
+                  "sha256": "fe84a2c0f30bfae4fb24539c38546f591f55aaf08d5d63fef73588c86cce1f1e",
+                  "observedTokens": [
+                    "presupuesto"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "verify-retire",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/performance-capacity-cost-validation-plan.md",
+                  "sha256": "fe84a2c0f30bfae4fb24539c38546f591f55aaf08d5d63fef73588c86cce1f1e",
+                  "observedTokens": [
+                    "presupuesto"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-007",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "boundary",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/ARCHITECTURE/application-structure.md",
+                  "sha256": "1d0fc96413b706db2b0092b31b35c3276c4d11429a8b34d324efcc441264a8a0",
+                  "observedTokens": [
+                    "legacy",
+                    "impide"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "no-growth",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/ARCHITECTURE/application-structure.md",
+                  "sha256": "1d0fc96413b706db2b0092b31b35c3276c4d11429a8b34d324efcc441264a8a0",
+                  "observedTokens": [
+                    "legacy",
+                    "impide"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "retirement",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/ARCHITECTURE/application-structure.md",
+                  "sha256": "1d0fc96413b706db2b0092b31b35c3276c4d11429a8b34d324efcc441264a8a0",
+                  "observedTokens": [
+                    "legacy",
+                    "impide"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-008",
+          "sourceStructuralStatus": "gap",
+          "dimensions": [
+            {
+              "id": "structured-record",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/incident-runbook.md",
+                  "sha256": "d6ac6873980beb2b81c9db87d25a6c5d8236c38c20b5df4c6084b7b4afdec09b",
+                  "observedTokens": [
+                    "causa raíz"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "corrective-action",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/incident-runbook.md",
+                  "sha256": "d6ac6873980beb2b81c9db87d25a6c5d8236c38c20b5df4c6084b7b4afdec09b",
+                  "observedTokens": [
+                    "causa raíz"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "verification-reuse",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/OPERATIONS/incident-runbook.md",
+                  "sha256": "d6ac6873980beb2b81c9db87d25a6c5d8236c38c20b5df4c6084b7b4afdec09b",
+                  "observedTokens": [
+                    "causa raíz"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bshandball",
+      "source": {
+        "remote": "https://github.com/billy-una/BSHandball.git",
+        "commit": "10f497384f5a7ea2456aee32623194ea02924186",
+        "mode": "git-ref"
+      },
+      "contracts": [
+        {
+          "id": "ENG-001",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "states",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/logicLayer/services/servicesThing/general/UIStateManager.js",
+                  "sha256": "7352ec615c3e247cc45af9d2ccd3edd221461b929c5acd499d9c169796530fdd",
+                  "observedTokens": [
+                    "loading",
+                    "empty",
+                    "error"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "transitions",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/logicLayer/services/servicesThing/general/UIStateManager.js",
+                  "sha256": "7352ec615c3e247cc45af9d2ccd3edd221461b929c5acd499d9c169796530fdd",
+                  "observedTokens": [
+                    "loading",
+                    "empty",
+                    "error"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "recovery",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/logicLayer/services/servicesThing/general/UIStateManager.js",
+                  "sha256": "7352ec615c3e247cc45af9d2ccd3edd221461b929c5acd499d9c169796530fdd",
+                  "observedTokens": [
+                    "loading",
+                    "empty",
+                    "error"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-002",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "trusted-context",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/server/lib/trusted-team-context.js",
+                  "sha256": "8d01b6fe9df959d6beceb34416483db84e13a344d69e7f7bd76df3bb425199ba",
+                  "observedTokens": [
+                    "teamId"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "single-effect",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/server/lib/trusted-team-context.js",
+                  "sha256": "8d01b6fe9df959d6beceb34416483db84e13a344d69e7f7bd76df3bb425199ba",
+                  "observedTokens": [
+                    "teamId"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "traceable-output",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/server/lib/trusted-team-context.js",
+                  "sha256": "8d01b6fe9df959d6beceb34416483db84e13a344d69e7f7bd76df3bb425199ba",
+                  "observedTokens": [
+                    "teamId"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-003",
+          "sourceStructuralStatus": "gap",
+          "dimensions": [
+            {
+              "id": "declared-policy",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/logicLayer/services/servicesOffline/OfflineSyncQueue.js",
+                  "sha256": "f560792c5e24a97d8a3dd619b046c735d1f291c2c2821931f13b9c83c733e9bc",
+                  "observedTokens": [
+                    "queue"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "bounded-retry",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/logicLayer/services/servicesOffline/OfflineSyncQueue.js",
+                  "sha256": "f560792c5e24a97d8a3dd619b046c735d1f291c2c2821931f13b9c83c733e9bc",
+                  "observedTokens": [
+                    "queue"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "visible-recovery",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/logicLayer/services/servicesOffline/OfflineSyncQueue.js",
+                  "sha256": "f560792c5e24a97d8a3dd619b046c735d1f291c2c2821931f13b9c83c733e9bc",
+                  "observedTokens": [
+                    "queue"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-004",
+          "sourceStructuralStatus": "gap",
+          "dimensions": [
+            {
+              "id": "immutable-artifact",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/INFRASTRUCTURE/deployment-devops.md",
+                  "sha256": "f797a9b38591f07698d2ff031f47c477cb39aa2e93c73f1307a5af2ad101935d",
+                  "observedTokens": [
+                    "rollback"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "promotion-gates",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/INFRASTRUCTURE/deployment-devops.md",
+                  "sha256": "f797a9b38591f07698d2ff031f47c477cb39aa2e93c73f1307a5af2ad101935d",
+                  "observedTokens": [
+                    "rollback"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "rollback",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/INFRASTRUCTURE/deployment-devops.md",
+                  "sha256": "f797a9b38591f07698d2ff031f47c477cb39aa2e93c73f1307a5af2ad101935d",
+                  "observedTokens": [
+                    "rollback"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-005",
+          "sourceStructuralStatus": "gap",
+          "dimensions": [
+            {
+              "id": "minimization",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/server/analytics/ErrorTelemetryService.js",
+                  "sha256": "619ad8a8db29aea202ecdc019d4680c29b4a3b62bc190e5fd25d45db42283afe",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "bounded-cardinality",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/server/analytics/ErrorTelemetryService.js",
+                  "sha256": "619ad8a8db29aea202ecdc019d4680c29b4a3b62bc190e5fd25d45db42283afe",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "non-blocking",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/server/analytics/ErrorTelemetryService.js",
+                  "sha256": "619ad8a8db29aea202ecdc019d4680c29b4a3b62bc190e5fd25d45db42283afe",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-006",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "baseline",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/tools/frontend/check-bundle-budgets.mjs",
+                  "sha256": "4102ef4d49709e15018f96ddb7c601143cfbc6723f83476dce685d72ac57a6ca",
+                  "observedTokens": [
+                    "budget"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "budget",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/tools/frontend/check-bundle-budgets.mjs",
+                  "sha256": "4102ef4d49709e15018f96ddb7c601143cfbc6723f83476dce685d72ac57a6ca",
+                  "observedTokens": [
+                    "budget"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "verify-retire",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "src/public/tools/frontend/check-bundle-budgets.mjs",
+                  "sha256": "4102ef4d49709e15018f96ddb7c601143cfbc6723f83476dce685d72ac57a6ca",
+                  "observedTokens": [
+                    "budget"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-007",
+          "sourceStructuralStatus": "implemented-local",
+          "dimensions": [
+            {
+              "id": "boundary",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/DEVELOPMENT/MODULES/CLIPS_LEGACY_BOUNDARY.md",
+                  "sha256": "7d34ceeebce625ec0149f58a68ce603df24ac2e9a4327a662cd240005617da85",
+                  "observedTokens": [
+                    "no puede crecer",
+                    "funcionalidad nueva"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "no-growth",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/DEVELOPMENT/MODULES/CLIPS_LEGACY_BOUNDARY.md",
+                  "sha256": "7d34ceeebce625ec0149f58a68ce603df24ac2e9a4327a662cd240005617da85",
+                  "observedTokens": [
+                    "no puede crecer",
+                    "funcionalidad nueva"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "retirement",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/DEVELOPMENT/MODULES/CLIPS_LEGACY_BOUNDARY.md",
+                  "sha256": "7d34ceeebce625ec0149f58a68ce603df24ac2e9a4327a662cd240005617da85",
+                  "observedTokens": [
+                    "no puede crecer",
+                    "funcionalidad nueva"
+                  ]
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        },
+        {
+          "id": "ENG-008",
+          "sourceStructuralStatus": "gap",
+          "dimensions": [
+            {
+              "id": "structured-record",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/INFRASTRUCTURE/production-runbook.md",
+                  "sha256": "126f06b2b7886ef8ec743f6e272b03aac0537d0d687b92b589201e437c04bbd1",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "corrective-action",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/INFRASTRUCTURE/production-runbook.md",
+                  "sha256": "126f06b2b7886ef8ec743f6e272b03aac0537d0d687b92b589201e437c04bbd1",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            },
+            {
+              "id": "verification-reuse",
+              "decision": "pending-semantic-review",
+              "candidateEvidence": [
+                {
+                  "path": "documentacion/INFRASTRUCTURE/production-runbook.md",
+                  "sha256": "126f06b2b7886ef8ec743f6e272b03aac0537d0d687b92b589201e437c04bbd1",
+                  "observedTokens": []
+                }
+              ],
+              "rationale": "La evidencia de nivel contrato debe revisarse contra el criterio específico de esta dimensión."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "projects": 2,
+    "contractsPerProject": 8,
+    "decisions": 48,
+    "pendingSemanticReview": 48,
+    "supported": 0,
+    "operationallyValidated": 0
+  },
+  "interpretation": "Expediente de evidencia candidata de una propuesta. No certifica cumplimiento, calidad, operación ni madurez de los proyectos."
+}
