@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "phase": 37,
+  "name": "COBRIA Engineering ampliado",
+  "state": "implemented-local-not-operationally-validated",
+  "closedLocally": "2026-12-08",
+  "coreImpact": "none",
+  "contracts": 6,
+  "implemented": 6,
+  "plan": "editorial/ampliacion-ingenieria/PLAN.md",
+  "externalPending": [
+    "prueba de carga en infraestructura autorizada",
+    "medición de latencia real por región",
+    "prueba de intrusión externa",
+    "métricas de experiencia en equipos reales",
+    "revisión humana"
+  ],
+  "localEvidence": [
+    "replication/src/roadmap.mjs",
+    "replication/scripts/validar-roadmap.mjs",
+    "replication/tests/phase37-roadmap.test.mjs",
+    "replication/examples/escala-c10/"
+  ]
+}

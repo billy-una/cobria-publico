@@ -23,6 +23,24 @@ se encuentra en `specification/phase-6/`.
 
 ## Rutas
 
+[Capacidad y escala](36-capacidad-y-escala.md): modelo de carga por nivel, primer
+límite del almacén, partición por ámbito, límite de tasa compartido y prueba de carga local.
+
+[Usuarios en todo el mundo](37-usuarios-en-todo-el-mundo.md): latencia mínima por zona,
+elección de región, consultas en serie, grupo de conexiones, caché local con límite y
+estado real de la base.
+
+[Seguridad web aplicada](38-seguridad-web-aplicada.md): política de contenido sin
+`unsafe-inline`, SRI, CORS por ambiente, subidas en cuarentena, un caso negativo de
+aislamiento por endpoint y política de secretos y dependencias.
+
+[Rendimiento del cliente](39-rendimiento-del-cliente.md): bytes comprimidos por ruta
+desde el HTML servido, carga diferida, fuentes, contenido sin JavaScript y la medición del
+sitio de COBRIA.
+
+[Crear el roadmap de un proyecto](40-crear-un-roadmap.md): diagnóstico medido,
+hallazgos priorizados, decisiones, olas con puerta y reversión, y su validador.
+
 [Cómo recorrer el libro y la web](35-como-recorrer-el-libro-y-la-web.md): rutas de
 entrada, búsqueda, lectura de fragmentos y repaso con límites explícitos.
 
