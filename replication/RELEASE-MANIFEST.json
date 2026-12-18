@@ -95,8 +95,8 @@
     },
     {
       "path": "examples/analitica-c7/README.md",
-      "bytes": 1210,
-      "sha256": "38a3b5825f6919b288ed26e655dbe4e6ee70d26e07a9f6364f7a5a4162043e12"
+      "bytes": 1524,
+      "sha256": "fd155def9a6ba1e6252b3ab7042ddea56d62d0c3494cf2fd1eb834cffb2d942a"
     },
     {
       "path": "examples/analitica-c7/demo.mjs",
@@ -114,6 +114,11 @@
       "sha256": "d49d65c431fef85464cac30e59e28b99635ffa1463e27049877a585ff0788a99"
     },
     {
+      "path": "examples/analitica-c7/multiples.mjs",
+      "bytes": 10072,
+      "sha256": "4414d4db7e154a04b78c6541824cb1ff8b95fda348fd6d21610988585b598e5a"
+    },
+    {
       "path": "examples/analitica-c7/package.json",
       "bytes": 218,
       "sha256": "a3f7bdeac2cbae9586278a5d63b68096518b6df292cf2333897129e3589b9cc7"
@@ -129,14 +134,24 @@
       "sha256": "c31e5f94d1f7de737a0d52d752f1d14e631a659c65086140ec727c6b8f9529b1"
     },
     {
+      "path": "examples/analitica-c7/test/multiples.test.mjs",
+      "bytes": 6154,
+      "sha256": "f67d2800262e61b344b86e2ac9c10ccaecd12bacaa3df938a7b9eadf4937cd82"
+    },
+    {
       "path": "examples/analitica-c7/test/taller.test.mjs",
       "bytes": 6826,
       "sha256": "2ef15b56b106638bd68a3f15bcd64b7feb46a3b82fd43fc2e6ad22ef6acdc7a9"
     },
     {
       "path": "examples/api-ux-c5/README.md",
-      "bytes": 1869,
-      "sha256": "85256566bc9bdb43e471fb4fd24ca5f2a2085a9116b5797028e23a359aec089c"
+      "bytes": 2779,
+      "sha256": "150b54df1d4d5d63f12c277a4b94067b6877967780ec5a12dbcb3f3325bee7a1"
+    },
+    {
+      "path": "examples/api-ux-c5/conflicto.mjs",
+      "bytes": 6389,
+      "sha256": "e6101400685f958e1b9fc15db574bfacf4ec558b60bb644935676dc5f17d58f1"
     },
     {
       "path": "examples/api-ux-c5/demo.mjs",
@@ -144,39 +159,49 @@
       "sha256": "d695a15237a7a36cd5858d1a0f5e9cc109ef51a104361e1f943c5b64b16251fe"
     },
     {
+      "path": "examples/api-ux-c5/formulario-html.mjs",
+      "bytes": 3023,
+      "sha256": "e4ab3faf3689576e2899473bc99385031b160651ce8595557d27f857afe44deb"
+    },
+    {
       "path": "examples/api-ux-c5/package.json",
       "bytes": 222,
       "sha256": "577c566ef692ccfe11774a55e7227907100e4f2141b19cd4fa8721b7c5b5ee75"
     },
     {
-      "path": "examples/api-ux-c5/public/app.js",
-      "bytes": 2145,
-      "sha256": "77295359d7b4947040f96c840ca97adc4c9bec04a94ce39448988a13cd7ec8d0"
+      "path": "examples/api-ux-c5/pagina.mjs",
+      "bytes": 2646,
+      "sha256": "47f0c837a8a623bee3c84672ecbc04fdf0512cc1209427425d002edffd0f2023"
     },
     {
-      "path": "examples/api-ux-c5/public/index.html",
-      "bytes": 1882,
-      "sha256": "01c127f25329ab5aa95b6d96e02c22c9ba419ff674aecd9626a9e7088ac84451"
+      "path": "examples/api-ux-c5/public/app.js",
+      "bytes": 4744,
+      "sha256": "cba2a470bccb01483ff6d8990e2bb1c4821187c5eaf0b7fdff0ea1f1e032ffe1"
     },
     {
       "path": "examples/api-ux-c5/public/style.css",
-      "bytes": 866,
-      "sha256": "42278cc9456b004eb2c427021ed1230e9cdcb3f86d1a7d0aef658e8d820aeb66"
+      "bytes": 1205,
+      "sha256": "cb7bd47f531ae4191bb1c4d053f95d9d3b5e4b120386754dfc3805db214441fd"
     },
     {
       "path": "examples/api-ux-c5/server.mjs",
-      "bytes": 6451,
-      "sha256": "5f43985ed20aab30e3aba7a29a21d544d14fa8e6dfc3c38cbe95371a38a3f024"
+      "bytes": 11662,
+      "sha256": "c8249b8260c93cc122b86c5c4b659114050d370460126d273a7063a6729bf75b"
+    },
+    {
+      "path": "examples/api-ux-c5/test/conflicto.test.mjs",
+      "bytes": 4951,
+      "sha256": "49c23b506c08f3a42a78ce0890d71dda49e15e5679c0178883d89a5ca1a98207"
     },
     {
       "path": "examples/api-ux-c5/test/http.test.mjs",
-      "bytes": 6418,
-      "sha256": "c8db235bd4c7d28a2d10780c608cdaf14edc94f580f299a100533d3ff6959e49"
+      "bytes": 10500,
+      "sha256": "caa52093c4ffbc83691526a31b0da14d2a91f6cb546e8c1a22b70d1f0f7a89f6"
     },
     {
       "path": "examples/api-ux-c5/verificar-interfaz.mjs",
-      "bytes": 3115,
-      "sha256": "a3e4db8bdeefe52558abe86584ad3f0fae1dd8c6ad5de1d0ccd5f55664a0e3a2"
+      "bytes": 4550,
+      "sha256": "e9dcc9bd8258f5fc1f3fd4b70aba02c674bd0f53394d22a55487d66440f10e34"
     },
     {
       "path": "examples/documentacion-c9/README.md",
@@ -320,8 +345,8 @@
     },
     {
       "path": "examples/ecosistema-app/src/infrastructure/repositorio-couchdb.mjs",
-      "bytes": 2622,
-      "sha256": "1ac5c2919a2b97ef074127194f988c62c958cf80a24f4df8149fe5718e3b2a4a"
+      "bytes": 2885,
+      "sha256": "e5d8b27177d8b48bcd83588683de375ec00c6daac18cdfcae2c88811f1f953da"
     },
     {
       "path": "examples/ecosistema-app/src/infrastructure/repositorio-documental-memoria.mjs",
@@ -335,8 +360,8 @@
     },
     {
       "path": "examples/ecosistema-app/src/infrastructure/repositorio-mongodb.mjs",
-      "bytes": 1085,
-      "sha256": "67e4bdf7a210d0259656d50b461397fad5a3eb94366ffb3c5444c0bf34512d41"
+      "bytes": 1843,
+      "sha256": "7c695abd5104bdf96d6c67c296fee939ff83e5e6f5650b57d04bb088cbdae39b"
     },
     {
       "path": "examples/ecosistema-app/src/infrastructure/security/auditoria-memoria.mjs",
@@ -450,8 +475,8 @@
     },
     {
       "path": "examples/ecosistema-app/test/app.test.mjs",
-      "bytes": 12294,
-      "sha256": "0ab835d8ccaabfd47ed888416454a5712a27c901ffcfb784f0029490173a6267"
+      "bytes": 12636,
+      "sha256": "5796b31b42d24fcc09413f70f7c0b02e33a97343db3544651f45c585349118f2"
     },
     {
       "path": "examples/ecosistema-app/test/build.test.mjs",
@@ -462,6 +487,11 @@
       "path": "examples/ecosistema-app/test/capas-c3.test.mjs",
       "bytes": 7777,
       "sha256": "52b7ab0e8dac9bf5368e95931c89922800f0c05a2502ba68553d094a34fca49c"
+    },
+    {
+      "path": "examples/ecosistema-app/test/concurrencia-adaptadores.test.mjs",
+      "bytes": 4771,
+      "sha256": "bf18b3ea96532b1b48f2fae8a60763eaa21ab81c083ac0bfa49b489c5fab076d"
     },
     {
       "path": "examples/ecosistema-app/test/datos-c2.test.mjs",
@@ -525,8 +555,8 @@
     },
     {
       "path": "examples/escala-c10/README.md",
-      "bytes": 5366,
-      "sha256": "e78b6499d4e88982653aeb24a519a00774e1ec35cf799d59f46bad097efc7111"
+      "bytes": 5905,
+      "sha256": "4a8cf426c0d098cc13f8bf94afe9b14d46c5a53b510586912df8d67f846a4e3d"
     },
     {
       "path": "examples/escala-c10/aislamiento.mjs",
@@ -554,6 +584,11 @@
       "sha256": "9a6dd7737bd1f37dc39885383c8082cef5b6f7549d82c21e4c19253f4e8f19e7"
     },
     {
+      "path": "examples/escala-c10/deteccion.mjs",
+      "bytes": 5037,
+      "sha256": "39cefcfd6f07451d6567dfc97f813d7c0f01a5c2c15efde935d6b4611c61da7e"
+    },
+    {
       "path": "examples/escala-c10/escenario.json",
       "bytes": 1972,
       "sha256": "c44f03e6c60068a1f637d3c2dc11ea3ac024cd9d1db3cd0098024a830e79331a"
@@ -569,9 +604,14 @@
       "sha256": "2cae1549e559e01a20cda78b517aadfa1853238a5657d125bd070a83bf3396b1"
     },
     {
+      "path": "examples/escala-c10/matriz-autorizacion.mjs",
+      "bytes": 6201,
+      "sha256": "5aa083bd605e591b4ddb83dc459d9303069015d43d07a08ed7009f2ff77169d7"
+    },
+    {
       "path": "examples/escala-c10/mediciones/sitio-cliente.json",
       "bytes": 31981,
-      "sha256": "5c57730f61715e11f0564a1f543ed7588c9571c9cdf384f6812f39626f188435"
+      "sha256": "c69b1c43e3abb7048b11ad8d9bb32950fc6dc182da5caa8bc46a1e385d29bf81"
     },
     {
       "path": "examples/escala-c10/medir-sitio.mjs",
@@ -639,9 +679,19 @@
       "sha256": "b8f4a88c8f846b9f078d1560da3fa87405382a4f5da59d0f95642be8b96af92f"
     },
     {
+      "path": "examples/escala-c10/test/deteccion.test.mjs",
+      "bytes": 5294,
+      "sha256": "2e3dd4583654eb5c1694b1191a47a220227fef15c26c2887d4f89fb4aa39cbb7"
+    },
+    {
       "path": "examples/escala-c10/test/limite-tasa.test.mjs",
       "bytes": 2899,
       "sha256": "31b3212e33e0965be31fd7179cc96b0485b9a03f45784597d3dbf54d82fa0474"
+    },
+    {
+      "path": "examples/escala-c10/test/matriz-autorizacion.test.mjs",
+      "bytes": 6216,
+      "sha256": "8786185624b7c5c7ac715bcf9d23d2f88c9c933dda97ac74de0afaefc807bd46"
     },
     {
       "path": "examples/escala-c10/test/modelo-carga.test.mjs",
@@ -670,8 +720,8 @@
     },
     {
       "path": "examples/integral-c8/README.md",
-      "bytes": 2324,
-      "sha256": "5f1a2cc9ca1e7efc506874843ed9f18e124b5694e6a38f30957acca906f59813"
+      "bytes": 2456,
+      "sha256": "152128cad109c9b59544462e7d42882ad636c471209cc28f48a30596c57970ad"
     },
     {
       "path": "examples/integral-c8/application/registrar-durable.mjs",
@@ -685,8 +735,8 @@
     },
     {
       "path": "examples/integral-c8/composition.mjs",
-      "bytes": 4021,
-      "sha256": "e92e06148a71fd204a4167ae7f1f75b25a8a71a8a2bcc1d297e1aecdf8f39f51"
+      "bytes": 4119,
+      "sha256": "98e19f7b17d21fd1c20405d5b747fd01b7946285d334ad902df30f4fd3f41f68"
     },
     {
       "path": "examples/integral-c8/demo.mjs",
@@ -704,19 +754,19 @@
       "sha256": "eda5f3e3dbc52113bf732c8ae1168b1d4628a0f4361927403bfc4484aee069fe"
     },
     {
-      "path": "examples/integral-c8/public/app.js",
-      "bytes": 2163,
-      "sha256": "0034e93524bcb5440713582013bf96273ba0402c57d1ddc643d18eda728d629c"
+      "path": "examples/integral-c8/pagina.mjs",
+      "bytes": 3307,
+      "sha256": "c951ed2c892c9991df04c8222945ce36a38358a3ef91a8b52c878106418f1720"
     },
     {
-      "path": "examples/integral-c8/public/index.html",
-      "bytes": 2357,
-      "sha256": "85758d41055e91b76d04aac17b4bf5dc40e6b769c4bdb056818dde9b27682e7a"
+      "path": "examples/integral-c8/public/app.js",
+      "bytes": 4535,
+      "sha256": "91bce8d981b6f8711573bc291f0f240c1669b09969013815524a935ba2e7192e"
     },
     {
       "path": "examples/integral-c8/public/style.css",
-      "bytes": 955,
-      "sha256": "c2534e13480104fa6698acdc6ef2612c8a3d0731886489e0d3b8b33520174c63"
+      "bytes": 1328,
+      "sha256": "1521b9f5729bf865b761f30fcd23b0d7321b437366afc2fc0f75141c31fa9570"
     },
     {
       "path": "examples/integral-c8/recorrido-ep4.mjs",
@@ -725,8 +775,8 @@
     },
     {
       "path": "examples/integral-c8/test/integracion.test.mjs",
-      "bytes": 7716,
-      "sha256": "e0c48e9fd53c8bd74a616fae97927261de14117056f82998735f944afc664a2c"
+      "bytes": 8758,
+      "sha256": "f84d86caec73f083e53f040dd2352fc6bfc4c04b68b67a177759ba4cb6db4ac0"
     },
     {
       "path": "examples/integral-c8/test/pc5-roles.test.mjs",
@@ -740,13 +790,148 @@
     },
     {
       "path": "examples/integral-c8/verificar-interfaz.mjs",
-      "bytes": 3209,
-      "sha256": "8c5f66ca4930ab1272e26ad3f0c0fa55cfebd319167214d014ac30237a5ca261"
+      "bytes": 3854,
+      "sha256": "823a660d5571329dd429069c8bee6864a831751b73005a9595d845b556a7a32f"
     },
     {
       "path": "examples/integral-c8/verificar.mjs",
       "bytes": 3017,
       "sha256": "1cb87f8cacf0132ef3258874c94bad66f770a7ea94deb0361ef16cb0e634a215"
+    },
+    {
+      "path": "examples/negocio-c11/README.md",
+      "bytes": 9678,
+      "sha256": "b33e8f96a02cced81d470bf713935ab6544fa3a74120e34084384b948606527b"
+    },
+    {
+      "path": "examples/negocio-c11/cola-justa.mjs",
+      "bytes": 5158,
+      "sha256": "5d6c1c6acc23f4ebaaab4bf6eeeec01e4336005ec098b9caa8e5a665400b0087"
+    },
+    {
+      "path": "examples/negocio-c11/contabilidad.mjs",
+      "bytes": 11925,
+      "sha256": "e521bf3e02cfd41e54eec6db0c44a5279daa27d8ca3d62e38ccbf9460879d8df"
+    },
+    {
+      "path": "examples/negocio-c11/costo.mjs",
+      "bytes": 5179,
+      "sha256": "fbf11292c587321547f341e8d31bd958a066201ec87a19237b9c9541c24430c9"
+    },
+    {
+      "path": "examples/negocio-c11/demo.mjs",
+      "bytes": 11404,
+      "sha256": "259cca10421060c5806a9b4b26c50a783bab9b46e8c494ef4e5590272ba3964b"
+    },
+    {
+      "path": "examples/negocio-c11/dinero.mjs",
+      "bytes": 9152,
+      "sha256": "88088701ab99b35da23b389e8d8c5a7bdafb7a0aba2b73b929c34501bcda17e2"
+    },
+    {
+      "path": "examples/negocio-c11/importacion.mjs",
+      "bytes": 13127,
+      "sha256": "5956be0b2e9f33607fdedf12498e0e218da6560973aba7cc964fb6792b883d30"
+    },
+    {
+      "path": "examples/negocio-c11/migracion.mjs",
+      "bytes": 10281,
+      "sha256": "5fc2eefbef99e62b591b7bf4f37d33c9d86ea64abe65e2cab66abc2911c46608"
+    },
+    {
+      "path": "examples/negocio-c11/notificaciones.mjs",
+      "bytes": 7595,
+      "sha256": "9da646c0f30cc7bc8e5983223a7e57efc7f2fadf98f6cb6a8724754a75c7dcc9"
+    },
+    {
+      "path": "examples/negocio-c11/package.json",
+      "bytes": 188,
+      "sha256": "e4e2c4a53fef8c02ffc4beb1be148d7e98e70fa567c632e65204a1cd7ad3c29f"
+    },
+    {
+      "path": "examples/negocio-c11/pagos.mjs",
+      "bytes": 8209,
+      "sha256": "6e9f3294e402fa5b577f296ab21715f4669e2897afad0e1d1748c9f1103f2fd9"
+    },
+    {
+      "path": "examples/negocio-c11/proveedor.mjs",
+      "bytes": 7507,
+      "sha256": "92ee3dd620c60171d01686d3539544d6b0cb0f48852260fbf1af33e68fc485c9"
+    },
+    {
+      "path": "examples/negocio-c11/reposicion.mjs",
+      "bytes": 8120,
+      "sha256": "fe5f88da428541b9f8d932cd6cf72361a93a3143bcd3766c33b8ce3d86419823"
+    },
+    {
+      "path": "examples/negocio-c11/salida.mjs",
+      "bytes": 11592,
+      "sha256": "0ada643a73e53ae25fdfbd51156746ef5ba2a32f7a9a5ec3fb3b50adcefde271"
+    },
+    {
+      "path": "examples/negocio-c11/test/cola-justa.test.mjs",
+      "bytes": 5052,
+      "sha256": "54424e03bb8a8fe2a133b771f3010622d72311db524a9e479306a69c70b00013"
+    },
+    {
+      "path": "examples/negocio-c11/test/contabilidad.test.mjs",
+      "bytes": 6254,
+      "sha256": "5347b2387b90861d7d9c0477fb26ead4943eba6b00a8d65a95be354d9b346c7c"
+    },
+    {
+      "path": "examples/negocio-c11/test/costo.test.mjs",
+      "bytes": 3137,
+      "sha256": "6255976b4808e0e8ce6993ac00fbfb787f940c864f697a33c9a59d0eaa58f9ac"
+    },
+    {
+      "path": "examples/negocio-c11/test/dinero.test.mjs",
+      "bytes": 4046,
+      "sha256": "7c0b407bc70a7aebb866f93db333899210d2f63beff354e22164340965de19ae"
+    },
+    {
+      "path": "examples/negocio-c11/test/importacion.test.mjs",
+      "bytes": 9028,
+      "sha256": "0df19cce04dab4c6ee48c34d79aa7168749cd61111d1c74da45b1bcc9edc0fd8"
+    },
+    {
+      "path": "examples/negocio-c11/test/migracion.test.mjs",
+      "bytes": 6137,
+      "sha256": "2ed581fe4822b652a9621b6abc2c0008f8c8a6466f330c4af8511597a7d3b495"
+    },
+    {
+      "path": "examples/negocio-c11/test/notificaciones.test.mjs",
+      "bytes": 4645,
+      "sha256": "403bd0170b9c99d2bacf73c3dc5f64ceb19580847825dab619652e6e6b163274"
+    },
+    {
+      "path": "examples/negocio-c11/test/pagos.test.mjs",
+      "bytes": 5688,
+      "sha256": "570ff2453ba6e665e72f8b218be6948abf004c5f2b5bbf2d7ffd61ec2414c9ad"
+    },
+    {
+      "path": "examples/negocio-c11/test/proveedor.test.mjs",
+      "bytes": 5838,
+      "sha256": "2d10020cf11abbbb89c2c5d09ad41efe0b296c237cb13de8704103cc48b58cc7"
+    },
+    {
+      "path": "examples/negocio-c11/test/reposicion.test.mjs",
+      "bytes": 6983,
+      "sha256": "7334d15ce00febe27da1b08b830ea75b5b216ae4c2acc2059820b11e854746ea"
+    },
+    {
+      "path": "examples/negocio-c11/test/salida.test.mjs",
+      "bytes": 8085,
+      "sha256": "075eee9883b737cc331bdfea1d76f4faa748537e9564ab25bdea2495f7991e41"
+    },
+    {
+      "path": "examples/negocio-c11/test/trabajos.test.mjs",
+      "bytes": 5440,
+      "sha256": "360a253c9f4e57c4d22ea7c4ca48d6008dbe1ab855eee7ff688ab473f6e5dbff"
+    },
+    {
+      "path": "examples/negocio-c11/trabajos.mjs",
+      "bytes": 10147,
+      "sha256": "237cc11680b989de1319fe96cd0f2151546e2c36ae7db3c1c8fe40e215e6c89e"
     },
     {
       "path": "examples/operacion-c6/README.md",
@@ -2231,7 +2416,7 @@
     {
       "path": "scripts/validate-curriculum.py",
       "bytes": 2481,
-      "sha256": "ad0ced9fc9db6ead77db61dda5bc275919edc422dffd5160c3213f389e68b66b"
+      "sha256": "55ee2bc00edf40fb6978af8c1f337f39af0357fb136212910b5db6033541c654"
     },
     {
       "path": "scripts/validate-operational-phase89.py",
@@ -2387,6 +2572,11 @@
       "path": "scripts/validate-phase37.py",
       "bytes": 5209,
       "sha256": "9c4e0b42f4c19fabb248052bc0a80544d3d84d98cccd2e4c7e7cd15804fbd904"
+    },
+    {
+      "path": "scripts/validate-phase38.py",
+      "bytes": 8636,
+      "sha256": "40f1171594ed5dd8de7d88997aef0c68edd6b6bf23a259c84b2a6289594d3d3c"
     },
     {
       "path": "scripts/validate-phase4.py",
@@ -2700,8 +2890,8 @@
     },
     {
       "path": "tests/c10-reader.test.mjs",
-      "bytes": 3132,
-      "sha256": "cd24f27d0c79e6252efe90172badc141a256591d3a85d089205c4a239a433575"
+      "bytes": 3158,
+      "sha256": "8390efb762726a81b0dc0ccd41fdb325d6a0cae45f8dde3ade3e3c46487a7fd1"
     },
     {
       "path": "tests/c12-portability.test.mjs",
@@ -2837,6 +3027,11 @@
       "path": "tests/ep8-scope.test.mjs",
       "bytes": 1587,
       "sha256": "d3169256724fbfef9e28f80dc83111a7f24dea69a962a22075cf311b17eff9bd"
+    },
+    {
+      "path": "tests/finales-de-linea.test.mjs",
+      "bytes": 1580,
+      "sha256": "719b143ac536a2767e62a26ce282e7bf7958c21bac5ef74a2b816822a3c92ff4"
     },
     {
       "path": "tests/leccion-atajo.test.mjs",

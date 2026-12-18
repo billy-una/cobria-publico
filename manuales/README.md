@@ -41,6 +41,35 @@ sitio de COBRIA.
 [Crear el roadmap de un proyecto](40-crear-un-roadmap.md): diagnóstico medido,
 hallazgos priorizados, decisiones, olas con puerta y reversión, y su validador.
 
+[Dinero y pagos](41-dinero-y-pagos.md): montos enteros en la unidad mínima, un solo
+redondeo, reparto sin perder céntimos, tipo de cambio con procedencia, libro que solo se
+anexa, estados de un pago con proveedor y conciliación.
+
+[Migrar datos en producción](42-migrar-datos-en-produccion.md): plan determinista con
+huella, simulacro, lotes reanudables, conciliación, activación por inquilino, datos
+maestros reales y reversión por compensación.
+
+[Proveedores externos](43-proveedores-externos.md): contrato por proveedor con
+ambiente, secreto por referencia, tiempo límite, reintentos acotados, cortacircuito y
+estados (sintético, sandbox, certificado, producción) que avanzan con evidencia.
+
+[Notificaciones](46-notificaciones.md): tipos y canales, preferencias que no apagan lo
+transaccional, bandeja con clave de idempotencia, intentos registrados y avisos sin secretos.
+
+[Costo por cliente](47-costo-por-cliente.md): precios con fuente y marcados como supuestos,
+costo por plan frente a un tope, un defecto convertido en costo y corrección con la medición.
+
+[Trabajo en equipo con git](48-trabajo-en-equipo-con-git.md): ramas cortas, solicitud de
+cambio y revisión, deshacer sin reescribir lo publicado y liberar con procedencia.
+
+[Salir a producción](45-salir-a-produccion.md): puertas con evidencia, aceptación por
+persona y escenario, una decisión que no supera su evidencia, acompañamiento, incidentes
+por síntoma y soporte que nunca pide secretos.
+
+[Trabajo en segundo plano](44-trabajo-en-segundo-plano.md): trabajos que llegan dos
+veces, leases con ficha, reintentos y trabajos muertos, cupos que se retienen y vencen,
+pasadas acotadas y el «hoy» del negocio según su zona horaria.
+
 [Cómo recorrer el libro y la web](35-como-recorrer-el-libro-y-la-web.md): rutas de
 entrada, búsqueda, lectura de fragmentos y repaso con límites explícitos.
 
