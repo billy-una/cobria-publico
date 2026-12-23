@@ -1,6 +1,6 @@
 # Plan de ampliación: lo que la biblioteca de informática enseña y COBRIA todavía no
 
-**Estado:** propuesto el 18 de diciembre de 2026. Billy aprobó la ola 0 (D2) ese día y está cerrada; las decisiones D1 y D3 a D8 esperan. El mismo día, a pedido de Billy, una segunda lectura a fondo de los capítulos que la primera solo hojeó añadió H26 a H41 (sección «Segunda lectura») y adelantó ocho módulos de taller y cuatro correcciones.
+**Estado:** propuesto el 18 de diciembre de 2026. Billy aprobó la ola 0 (D2) ese día y está cerrada; aceptó las decisiones D1 y D3 a D8 el 22 de diciembre de 2026. Olas 0 a 11 cerradas en local (falta republicar): fase 40 implementada en local sin validación operativa, con los nueve contratos implementados en local y llevados a libro y sitio. El mismo día, a pedido de Billy, una segunda lectura a fondo de los capítulos que la primera solo hojeó añadió H26 a H41 (sección «Segunda lectura») y adelantó ocho módulos de taller y cuatro correcciones.
 **Fecha:** 18 de diciembre de 2026.
 **Pidió el plan:** Billy, después de reunir 28 libros de informática en `Documentos/libros`.
 **Alcance:** COBRIA Engineering, talleres y material pedagógico. No modifica COBRIA Core 1.0.
@@ -212,7 +212,7 @@ con la ola 7.
 
 ## 4. Decisiones de Billy
 
-Nada se implementa hasta que Billy decida. Cada fila trae la opción recomendada.
+Billy aceptó las ocho propuestas (D2 el 18 y las demás el 22 de diciembre de 2026). Puede cambiar cualquiera antes de la ola que la usa.
 
 | Id | Decisión | Propuesta | Usada en |
 |---|---|---|---|
@@ -230,17 +230,17 @@ Nada se implementa hasta que Billy decida. Cada fila trae la opción recomendada
 | Ola | Prioridad | Contenido | Puerta | Reversión |
 |---|---|---|---|---|
 | 0 | P0 | Corregir los defectos (D2): escritura condicional en MongoDB, 409 de CouchDB como `STALE_REVISION`, prueba de dos escrituras simultáneas, errores por campo y formularios sin JavaScript en C5 y C8. Cerrada | La prueba de concurrencia falla antes de la corrección y pasa después; `make verificar` | Revertir el commit |
-| 1 | P0 | Esqueleto de la fase 40 y tema A (H1, H17): ENG-028 y manual 55 | Dos retenciones simultáneas no sobrevenden; la reconexión detecta el conflicto | Revertir el lote |
-| 2 | P0 | Tema B (H2, H3): ENG-029, manual 56, módulo `identidad` | Respuesta idéntica con o sin cuenta; sesión rotada al entrar; CSRF rechazado | Revertir el lote |
-| 3 | P0 | Tema C (H4, H11, H12): ENG-030, manual 57, módulos `webhook`, `cifrado-campos` y `claves`; `pagos.mjs` deja de recibir avisos sin verificar; T-05 corregido | Una firma alterada se rechaza antes de leer el JSON; un cifrado copiado a otro ámbito no se descifra | Revertir el lote |
-| 4 | P0 | Tema E (H6, H16): ENG-032, manual 59, módulo `cache-http` | Una respuesta con ámbito marcada `public` falla; la revisión sin cambios responde 304 | Revertir el lote |
-| 5 | P0 | Tema F (H7, H8, H18, H19): ENG-033 y manual 60 | Una puerta de salida sin evaluación registrada no pasa; ningún resultado con personas se inventa | Revertir el lote |
-| 6 | P1 | Tema D (H5, H13, H14, H15): ENG-031, manual 58, módulos `flujos`, `doble-control`, `auditoria` y `url-saliente` | Una transición sin caso negativo se señala; la misma persona no aprueba dos veces | Revertir el lote |
-| 7 | P1 | Tema G (H20, H21): manual 61, unidades nuevas del manual 35 y hooks locales | Cada unidad pasa su prueba; el hook ejecuta la puerta mínima | Revertir el lote |
-| 8 | P0 | Tema H (H9, H10, H22): ENG-034, ENG-035, manuales 62 y 63, módulos en `analitica-c7` | Los falsos positivo y negativo actuales se miden antes y después sin borrarlos | Revertir el lote |
-| 9 | P1 | Temas I y J (H23, H24): ENG-036, manual 64, taller `decisiones-c13` y enmiendas al plan de datos | Una política que no supera a la regla actual en simulación se rechaza | Revertir el lote |
-| 10 | P2 | Tema K (H25), libro, sitio, currículo, prácticas, referencias y validador de la fase 40 | `make verificar`; regeneración sin diferencias manuales | Regenerar desde el commit anterior |
-| 11 | P1 | Cierre: estado honesto de la fase y republicación sin etiqueta nueva | Árbol público idéntico; Actions deshabilitado | Republicar el árbol anterior en un commit nuevo, sin forzar |
+| 1 | P0 | Esqueleto de la fase 40 y tema A (H1, H17): ENG-028 y manual 55. Cerrada; el 409 de la API de C5 ya explica el conflicto (H33); falta la tabla en la página sin JavaScript | Dos retenciones simultáneas no sobrevenden; la reconexión detecta el conflicto | Revertir el lote |
+| 2 | P0 | Tema B (H2, H3): ENG-029, manual 56, módulo `identidad`. Cerrada | Respuesta idéntica con o sin cuenta; sesión rotada al entrar; CSRF rechazado | Revertir el lote |
+| 3 | P0 | Tema C (H4, H11, H12): ENG-030, manual 57, módulos `webhook`, `cifrado-campos` y `claves`; `pagos.mjs` deja de recibir avisos sin verificar; T-05 corregido. Cerrada; claves y cifrado viven en `negocio-c11` | Una firma alterada se rechaza antes de leer el JSON; un cifrado copiado a otro ámbito no se descifra | Revertir el lote |
+| 4 | P0 | Tema E (H6, H16): ENG-032, manual 59, módulo `cache-http`. Cerrada | Una respuesta con ámbito marcada `public` falla; la revisión sin cambios responde 304 | Revertir el lote |
+| 5 | P0 | Tema F (H7, H8, H18, H19): ENG-033 y manual 60. Cerrada; módulo `evaluacion` en `api-ux-c5` | Una puerta de salida sin evaluación registrada no pasa; ningún resultado con personas se inventa | Revertir el lote |
+| 6 | P1 | Tema D (H5, H13, H14, H15): ENG-031, manual 58, módulos `flujos`, `doble-control`, `auditoria` y `url-saliente`. Cerrada; se sumó `riesgos` para H15 | Una transición sin caso negativo se señala; la misma persona no aprueba dos veces | Revertir el lote |
+| 7 | P1 | Tema G (H20, H21): manual 61, unidades nuevas del manual 35 y hooks locales. Cerrada; las unidades 12 a 16 viven en `ecosistema-app/taller-siguiente/` para no alterar el piloto validado de once unidades, y el hook es `.githooks/pre-commit`, que cada copia activa por su cuenta | Cada unidad pasa su prueba; el hook ejecuta la puerta mínima | Revertir el lote |
+| 8 | P0 | Tema H (H9, H10, H22): ENG-034, ENG-035, manuales 62 y 63, módulos en `analitica-c7`. Cerrada; antes 1 falso positivo y 1 falso negativo, después 0 y 1 | Los falsos positivo y negativo actuales se miden antes y después sin borrarlos | Revertir el lote |
+| 9 | P1 | Temas I y J (H23, H24): ENG-036, manual 64, taller `decisiones-c13` y enmiendas al plan de datos. Cerrada; enmiendas en ENG-023 (censura) y ENG-026 (calibración, contrafactual y explicación) | Una política que no supera a la regla actual en simulación se rechaza | Revertir el lote |
+| 10 | P2 | Tema K (H25), libro, sitio, currículo, prácticas, referencias y validador de la fase 40. Cerrada: prácticas OP33-OP42, tema K en siete manuales, procedencia por área y validador ampliado. Billy aprobó la consulta de enlaces el 22 de diciembre de 2026: 23 libros de esta fase entran en `referencias.bib`; Lucena y *Python para todos* quedan fuera porque su página no respondió o estaba suspendida | `make verificar`; regeneración sin diferencias manuales | Regenerar desde el commit anterior |
+| 11 | P1 | Cierre: estado honesto de la fase y republicación sin etiqueta nueva. Cerrada en local el 22 de diciembre de 2026: fase implementada en local sin validación operativa; la republicación espera la aprobación de Billy | Árbol público idéntico; Actions deshabilitado | Republicar el árbol anterior en un commit nuevo, sin forzar |
 
 Cada lote termina con `make verificar`, un commit sin coautoría y la lista de lo que queda
 sin demostrar.

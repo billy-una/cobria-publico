@@ -1,6 +1,6 @@
 # Plan de ampliación: medir, experimentar y predecir con datos del negocio
 
-**Estado:** propuesto el 17 de diciembre de 2026. Las decisiones D1 a D8 esperan a Billy.
+**Estado:** aceptado el 22 de diciembre de 2026: Billy aceptó las decisiones D1 a D8 tal como se proponen. Olas 0 a 7 cerradas en local (falta republicar): fase 39 implementada en local sin validación operativa, con los cinco contratos implementados en local y llevados a libro y sitio y el manual 54 sin contrato (D5). La ola 9 de la fase 40 enmendó ENG-023 (censura) y ENG-026 (calibración, contrafactual y explicación local). Se alterna con las olas P0 de la fase 40 (D3 de ese plan).
 **Fecha:** 17 de diciembre de 2026.
 **Pidió el plan:** Billy, con tres libros de ciencia de datos como material de análisis.
 **Alcance:** COBRIA Engineering y material pedagógico. No modifica COBRIA Core 1.0 ni la
@@ -125,7 +125,7 @@ cancelaciones, generados con semilla fija. Cada módulo trae un caso aceptado y 
 
 ## 4. Decisiones de Billy
 
-Nada se implementa hasta que Billy decida. Cada fila trae la opción recomendada.
+Billy aceptó las ocho propuestas el 22 de diciembre de 2026. Puede cambiar cualquiera antes de la ola que la usa.
 
 | Id | Decisión | Propuesta | Usada en |
 |---|---|---|---|
@@ -143,13 +143,13 @@ Nada se implementa hasta que Billy decida. Cada fila trae la opción recomendada
 | Ola | Prioridad | Contenido | Puerta | Reversión |
 |---|---|---|---|---|
 | 0 | P0 | Decisiones D1 a D8 y esqueleto de la fase 39 con `status.json` en `proposal` | `make verificar`; ningún producto existente cambia | Revertir el commit |
-| 1 | P0 | Tema A (H1, H2): ENG-023, manual 49, módulos `azar`, `describir` e `incertidumbre` | Un promedio de cola larga sin mediana se rechaza; un faltante no suma cero; un cambio dentro del intervalo no se anuncia | Revertir el lote |
-| 2 | P0 | Tema B (H3): ENG-024, manual 50, módulo `experimento` | Un experimento sin registro previo no se analiza; la misma unidad cae siempre en el mismo grupo; un desbalance de tamaños se detecta | Revertir el lote |
-| 3 | P1 | Tema C (H4): ENG-025, manual 51, módulo `pronostico` | Un modelo que no supera la línea base ingenua se rechaza; pedir fuera del rango falla | Revertir el lote |
-| 4 | P1 | Temas D y E (H5, H6, H7, H9): ENG-026 y ENG-027, manuales 52 y 53, módulos `modelo` y `vigilancia` | Usar la partición de prueba dos veces falla; el umbral cambia cuando cambian los costos; la deriva alerta sin reentrenar | Revertir el lote |
-| 5 | P2 | Tema F (H8): manual 54 y `desde-cero/` | Cada algoritmo pasa sus pruebas con datos conocidos | Revertir el lote |
-| 6 | P1 | Libro y sitio según D6, currículo, prácticas, referencias (D8) y validador de la fase 39 | `make verificar`; regeneración sin diferencias manuales | Regenerar desde el commit anterior |
-| 7 | P1 | Cierre: estado honesto de la fase y republicación sin etiqueta nueva | Árbol público idéntico; Actions deshabilitado | Republicar el árbol anterior en un commit nuevo, sin forzar |
+| 1 | P0 | Tema A (H1, H2): ENG-023, manual 49, módulos `azar`, `describir` e `incertidumbre`. Cerrada | Un promedio de cola larga sin mediana se rechaza; un faltante no suma cero; un cambio dentro del intervalo no se anuncia | Revertir el lote |
+| 2 | P0 | Tema B (H3): ENG-024, manual 50, módulo `experimento`. Cerrada | Un experimento sin registro previo no se analiza; la misma unidad cae siempre en el mismo grupo; un desbalance de tamaños se detecta | Revertir el lote |
+| 3 | P1 | Tema C (H4): ENG-025, manual 51, módulo `pronostico`. Cerrada | Un modelo que no supera la línea base ingenua se rechaza; pedir fuera del rango falla | Revertir el lote |
+| 4 | P1 | Temas D y E (H5, H6, H7, H9): ENG-026 y ENG-027, manuales 52 y 53, módulos `modelo` y `vigilancia`. Cerrada | Usar la partición de prueba dos veces falla; el umbral cambia cuando cambian los costos; la deriva alerta sin reentrenar | Revertir el lote |
+| 5 | P2 | Tema F (H8): manual 54 y `desde-cero/`. Cerrada; incluye también el árbol de decisión | Cada algoritmo pasa sus pruebas con datos conocidos | Revertir el lote |
+| 6 | P1 | Libro y sitio según D6, currículo, prácticas, referencias (D8) y validador de la fase 39. Cerrada: prácticas OP27-OP32 en el área de IA, procedencia por libro, validador ampliado y los tres libros en `referencias.bib`, junto con los de la fase 40 | `make verificar`; regeneración sin diferencias manuales | Regenerar desde el commit anterior |
+| 7 | P1 | Cierre: estado honesto de la fase y republicación sin etiqueta nueva. Cerrada en local el 22 de diciembre de 2026: fase implementada en local sin validación operativa; la republicación espera la aprobación de Billy | Árbol público idéntico; Actions deshabilitado | Republicar el árbol anterior en un commit nuevo, sin forzar |
 
 Cada lote termina con `make verificar`, un commit sin coautoría y la lista de lo que queda
 sin demostrar.

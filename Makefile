@@ -76,6 +76,8 @@ ayuda:
 	@echo "  make verificar-fase-36      Evalúa publicación sin publicar ni firmar"
 	@echo "  make verificar-fase-37      Comprueba los contratos ENG-009 a ENG-014"
 	@echo "  make verificar-fase-38      Comprueba los contratos ENG-015 a ENG-022"
+	@echo "  make verificar-fase-39      Comprueba los contratos ENG-023 a ENG-027"
+	@echo "  make verificar-fase-40      Comprueba los contratos ENG-028 a ENG-036"
 	@echo "  make generar-manifiestos    Regenera las vistas de máquina"
 	@echo "  make generar-esquemas       Regenera JSON Schema específicos"
 	@echo "  make verificar-replica      Ejecuta el conjunto científico de pruebas"
@@ -87,7 +89,7 @@ ayuda:
 	@echo "  make verificar-cierre-18   Valida publicación y retiene la etiqueta estable si faltan personas"
 	@echo "  make preparar-estable      Rechaza la promoción mientras existan puertas humanas pendientes"
 
-verificar: verificar-curriculo verificar-fase-2 verificar-fase-3 verificar-fase-4 verificar-fase-5 verificar-fase-6 verificar-fase-7 verificar-fase-8 verificar-fase-9 verificar-fase-10 verificar-fase-11 verificar-fase-12 verificar-fase-13 verificar-fase-14 verificar-fase-15 verificar-fase-16 verificar-fase-17 verificar-fase-18 verificar-fase-19 verificar-fase-20 verificar-fase-21 verificar-fase-22 verificar-fase-23 verificar-fase-24 verificar-fase-25 verificar-fase-26 verificar-fase-27 verificar-fase-28 verificar-fase-29 verificar-fase-30 verificar-fase-31 verificar-fase-32 verificar-fase-33 verificar-fase-34 verificar-fase-35 verificar-fase-36 verificar-fase-37 verificar-fase-38 verificar-r7 verificar-r8 verificar-replica verificar-sitio
+verificar: verificar-curriculo verificar-fase-2 verificar-fase-3 verificar-fase-4 verificar-fase-5 verificar-fase-6 verificar-fase-7 verificar-fase-8 verificar-fase-9 verificar-fase-10 verificar-fase-11 verificar-fase-12 verificar-fase-13 verificar-fase-14 verificar-fase-15 verificar-fase-16 verificar-fase-17 verificar-fase-18 verificar-fase-19 verificar-fase-20 verificar-fase-21 verificar-fase-22 verificar-fase-23 verificar-fase-24 verificar-fase-25 verificar-fase-26 verificar-fase-27 verificar-fase-28 verificar-fase-29 verificar-fase-30 verificar-fase-31 verificar-fase-32 verificar-fase-33 verificar-fase-34 verificar-fase-35 verificar-fase-36 verificar-fase-37 verificar-fase-38 verificar-fase-39 verificar-fase-40 verificar-r7 verificar-r8 verificar-replica verificar-sitio
 
 .PHONY: verificar-c0
 verificar: verificar-c0
@@ -534,6 +536,17 @@ verificar-fase-37:
 verificar-fase-38:
 	node --test replication/examples/negocio-c11/test/*.test.mjs
 	python3 replication/scripts/validate-phase38.py
+
+.PHONY: verificar-fase-39
+verificar-fase-39:
+	npm test --prefix replication/examples/datos-c12
+	python3 replication/scripts/validate-phase39.py
+
+.PHONY: verificar-fase-40
+verificar-fase-40:
+	node --test replication/examples/negocio-c11/test/concurrencia.test.mjs replication/examples/ecosistema-app/test/concurrencia-adaptadores.test.mjs replication/examples/escala-c10/test/identidad.test.mjs replication/examples/negocio-c11/test/webhook.test.mjs replication/examples/negocio-c11/test/cifrado-campos.test.mjs replication/examples/escala-c10/test/cache-http.test.mjs replication/examples/api-ux-c5/test/evaluacion.test.mjs replication/examples/negocio-c11/test/doble-control.test.mjs replication/examples/negocio-c11/test/flujos.test.mjs replication/examples/negocio-c11/test/url-saliente.test.mjs replication/examples/ecosistema-app/taller-siguiente/siguiente.test.mjs replication/scripts/puerta-minima.test.mjs replication/examples/analitica-c7/test/buscador.test.mjs replication/examples/analitica-c7/test/presupuesto-modelo.test.mjs replication/examples/decisiones-c13/test/politica.test.mjs replication/examples/decisiones-c13/test/asignacion.test.mjs replication/examples/decisiones-c13/test/indices.test.mjs
+	npm test --prefix replication/examples/engineering-lab
+	python3 replication/scripts/validate-phase40.py
 
 verificar-replica:
 	cd replication && npm test

@@ -53,6 +53,62 @@ maestros reales y reversión por compensación.
 ambiente, secreto por referencia, tiempo límite, reintentos acotados, cortacircuito y
 estados (sintético, sandbox, certificado, producción) que avanzan con evidencia.
 
+[Decidir y asignar](64-decidir-y-asignar.md): sobreventa y reposición por valor esperado con
+simulación, asignación de guías con verificador, precio sombra e índices.
+
+[Buscador y evaluación](62-buscador-y-evaluacion.md): normalizar, índice invertido, BM25,
+juicios de relevancia, nDCG y comparación pareada.
+
+[Presupuesto de un modelo](63-presupuesto-de-un-modelo.md): versión fijada, costo y
+latencia con tope, conformidad al cambiar de proveedor y juez validado contra personas.
+
+[Programar sin miedo](61-programar-sin-miedo.md): las unidades 12 a 16 después del taller
+inicial y Git individual con una puerta local versionada.
+
+[Abuso y controles internos](58-abuso-y-controles-internos.md): casos negativos por
+transición, doble control, suplantación auditada, auditoría encadenada, peticiones
+salientes y registro de riesgos.
+
+[Probar con personas](60-probar-con-personas.md): objetivos de usabilidad medibles, sesiones
+con cinco personas, evaluación heurística con gravedad, ningún resultado simulado y cuándo
+confirmar o deshacer.
+
+[Caché HTTP y red](59-cache-http-y-red.md): política de caché por ruta, ninguna respuesta
+con ámbito en una caché compartida, ETag y 304, plazo total propagado y `Retry-After`.
+
+[Criptografía aplicada](57-criptografia-aplicada.md): avisos firmados verificados sobre el
+cuerpo crudo, cifrado de campos atado a su contexto, claves con versión y propósito, y
+huellas con clave.
+
+[Algoritmos desde cero](54-algoritmos-desde-cero.md): regresión, vecinos más cercanos, Bayes
+ingenuo, k-medias y árbol de decisión en pocas líneas, para saber qué hace una biblioteca.
+
+[Modelo predictivo de punta a punta](52-modelo-predictivo-de-punta-a-punta.md): regla simple,
+prueba que se abre una vez, preparación solo con entrenamiento, validación cruzada, umbral
+por costo y calidad por grupo.
+
+[Vigilar un modelo](53-vigilar-un-modelo.md): deriva de entradas, error real, alertas que
+abren una revisión humana y vuelta a la línea base.
+
+[Pronosticar la demanda](51-pronosticar-la-demanda.md): superar a la regla ingenua,
+validar en el tiempo, publicar el intervalo, no extrapolar y registrar el error real.
+
+[Experimentos de producto](50-experimentos-de-producto.md): prueba A/B registrada antes de
+empezar, tamaño por potencia, asignación estable, desbalance de grupos, por qué no se mira
+cada día y corrección de Holm.
+
+[Medir el negocio](49-medir-el-negocio.md): mediana y percentiles cuando hay cola larga,
+faltantes que no son cero, intervalos por bootstrap y cambios que no se anuncian porque son
+ruido.
+
+[Identidad y sesiones](56-identidad-y-sesiones.md): contraseñas con derivación lenta,
+ingreso que no revela cuentas, restablecimiento de un uso, cookie segura, CSRF y salida que
+revoca en el servidor.
+
+[Escrituras simultáneas](55-escrituras-simultaneas.md): comprobar y escribir en una sola
+operación condicional, conflictos con nombre, retenciones idempotentes y reconexión que
+detecta lo que otro cambió.
+
 [Notificaciones](46-notificaciones.md): tipos y canales, preferencias que no apagan lo
 transaccional, bandeja con clave de idempotencia, intentos registrados y avisos sin secretos.
 
